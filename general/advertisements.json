@@ -24,6 +24,50 @@
       "actionUrl": "https://example.com",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31"
+    },
+    {
+      "id": "GENERAL-TEST-002",
+      "enabled": true,
+      "adType": "native",
+      "priority": 90,
+      "advertiser": "Local Shopping Centre",
+      "content": {
+        "en": {
+          "title": "Weekend Shopping",
+          "description": "Explore our latest shopping offers.",
+          "buttonText": "View offers"
+        },
+        "ta": {
+          "title": "வார இறுதி சலுகைகள்",
+          "description": "எங்கள் புதிய சலுகைகளைப் பாருங்கள்.",
+          "buttonText": "சலுகைகளைப் பார்க்க"
+        }
+      },
+      "actionUrl": "https://example.com",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31"
+    },
+    {
+      "id": "GENERAL-TEST-003",
+      "enabled": true,
+      "adType": "native",
+      "priority": 80,
+      "advertiser": "Local Restaurant",
+      "content": {
+        "en": {
+          "title": "Restaurant Offers",
+          "description": "Enjoy delicious food with your family.",
+          "buttonText": "View offers"
+        },
+        "ta": {
+          "title": "உணவக சலுகைகள்",
+          "description": "குடும்பத்துடன் சுவையான உணவை ரசியுங்கள்.",
+          "buttonText": "சலுகைகளைப் பார்க்க"
+        }
+      },
+      "actionUrl": "https://example.com",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31"
     }
   ]
 }
