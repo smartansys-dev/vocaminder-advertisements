@@ -1,5 +1,29 @@
+
 {
   "schemaVersion": 1,
   "enabled": true,
-  "advertisements": []
+  "advertisements": [
+    {
+      "id": "GENERAL-TEST-001",
+      "enabled": true,
+      "adType": "native",
+      "priority": 100,
+      "advertiser": "VocaMinder",
+      "content": {
+        "en": {
+          "title": "Special Offers",
+          "description": "Discover offers in your area.",
+          "buttonText": "View offers"
+        },
+        "ta": {
+          "title": "சிறப்பு சலுகைகள்",
+          "description": "உங்கள் பகுதியில் உள்ள சலுகைகள்.",
+          "buttonText": "சலுகைகளைப் பார்க்க"
+        }
+      },
+      "actionUrl": "https://example.com",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31"
+    }
+  ]
 }
