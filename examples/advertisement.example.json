@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "advertisements": [
+    {
+      "id": "DEMO-001",
+      "enabled": false,
+      "adType": "native",
+      "priority": 100,
+      "advertiser": "Sample business",
+      "content": {
+        "en": {
+          "title": "Sample offer",
+          "description": "Example only",
+          "buttonText": "View offer"
+        },
+        "ta": {
+          "title": "மாதிரி சலுகை",
+          "description": "உதாரணம் மட்டும்",
+          "buttonText": "சலுகைகளைப் பார்க்க"
+        }
+      },
+      "actionUrl": "https://example.com",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31"
+    }
+  ]
+}

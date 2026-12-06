@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "districts": [
+    {
+      "id": "chengalpattu",
+      "nameEn": "Chengalpattu",
+      "nameTa": "செங்கல்பட்டு",
+      "enabled": true
+    },
+    {
+      "id": "madurai",
+      "nameEn": "Madurai",
+      "nameTa": "மதுரை",
+      "enabled": true
+    },
+    {
+      "id": "coimbatore",
+      "nameEn": "Coimbatore",
+      "nameTa": "கோயம்புத்தூர்",
+      "enabled": true
+    }
+  ]
+}
