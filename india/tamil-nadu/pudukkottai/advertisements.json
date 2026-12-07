@@ -1191,7 +1191,12 @@
         "zone": "IST"
       },
       "startDate": "2026-12-07",
-      "endDate": "2026-12-25"
+      "endDate": "2026-12-25",
+      "pricing": {
+        "amount": 150,
+        "currency": "INR",
+        "unit": "ticket"
+      }
     },
     {
       "id": "PDK-DEMO-EVENT-002",
@@ -1275,10 +1280,129 @@
         "day": "Monday",
         "startTime": "9AM",
         "endTime": "1PM",
-        "zone": "IST"
+        "zone": "IST",
+        "freeEntry": true
       },
       "startDate": "2026-12-07",
       "endDate": "2026-12-28"
+    },
+    {
+      "id": "PDK-DEMO-PRICE-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "shopping",
+      "priority": 189,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Festival shopping",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – திருவிழா சலுகை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1499,
+        "originalPrice": 1999,
+        "currency": "INR",
+        "discountPercent": 25
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-002",
+      "enabled": true,
+      "adType": "native",
+      "category": "rental",
+      "priority": 188,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – 2 BHK house for rent",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – 2 BHK வாடகை வீடு",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 8500,
+        "currency": "INR",
+        "unit": "month",
+        "advance": 50000,
+        "negotiable": true
+      },
+      "property": {
+        "propertyType": "house",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "areaSqFt": 1200,
+        "furnishing": "semi_furnished"
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "real_estate",
+      "priority": 187,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Apartment for sale",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – அடுக்குமாடி வீடு விற்பனை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 4500000,
+        "currency": "INR",
+        "negotiable": true
+      },
+      "property": {
+        "propertyType": "apartment",
+        "bedrooms": 3,
+        "areaSqFt": 1500
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-004",
+      "enabled": true,
+      "adType": "native",
+      "category": "land_sale",
+      "priority": 186,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Residential land",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – வீட்டு மனை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1200000,
+        "currency": "INR"
+      },
+      "property": {
+        "propertyType": "land",
+        "areaSqFt": 2400
+      }
     }
   ]
 }
