@@ -1,52 +1,39 @@
-
 {
   "schemaVersion": 1,
   "enabled": true,
   "advertisements": [
     {
-      "id": "GENERAL-TEST-001",
+      "id": "GEN-QA-001",
       "enabled": true,
       "adType": "native",
-      "priority": 100,
-      "advertiser": "Sri Shopping Centre",
       "category": "shopping",
+      "priority": 999,
+      "advertiserId": "ADV-QA-001",
+      "advertiser": "General QA",
+      "content": {
+        "en": {
+          "title": "General QA advertisement",
+          "description": "Fictional test only"
+        },
+        "ta": {
+          "title": "பொது சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
       "location": {
-        "address": "123 Main Road",
+        "address": "Sample venue",
         "city": "Pudukkottai",
         "district": "Pudukkottai",
         "state": "Tamil Nadu",
         "country": "India",
-        "postalCode": "622001",
-        "localAddress": "123 மெயின் ரோடு",
         "localCity": "புதுக்கோட்டை",
-        "localState": "தமிழ்நாடு",
-        "latitude": null,
-        "longitude": null,
-        "mapsUrl": null
+        "localState": "தமிழ்நாடு"
       },
-      "contact": {
-        "website": "https://example.com",
-        "instagram": null,
-        "whatsapp": null,
-        "phone": null,
-        "facebook": null,
-        "youtube": null,
-        "email": null
-      },
-      "content": {
-        "en": {
-          "title": "Weekend Special Offers",
-          "description": "Up to 30% discount"
-        },
-        "ta": {
-          "title": "வார இறுதி சலுகைகள்",
-          "description": "30% வரை தள்ளுபடி"
-        }
-      },
-      "logo": null,
-      "image": null,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31"
+      "pricing": {
+        "discountPercent": 30
+      }
     }
   ]
 }

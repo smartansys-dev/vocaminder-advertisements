@@ -1,0 +1,1 @@
+Development-only fictional fixtures. Back up existing feeds before replacing. Political category should remain disabled; its sample tests exclusion. Dates expire January 31 2027. No real contact numbers or images. Restore original feeds after testing. Expected 35 district + 1 general if all other categories enabled. Event samples end January 25 2027.
