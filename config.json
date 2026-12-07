@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "refreshIntervalMinutes": 60,
+  "refreshIntervalMinutes": 1,
   "rotationIntervalSeconds": 10,
   "cacheExpiryHours": 24,
   "districtAdsEnabled": true,
