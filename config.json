@@ -1,19 +1,14 @@
+
 {
   "schemaVersion": 1,
   "enabled": true,
-  "refreshIntervalMinutes": 1,
+  "refreshIntervalMinutes": 60,
   "rotationIntervalSeconds": 10,
   "cacheExpiryHours": 24,
-  "generalAdsEnabled": true,
-  "countryAdsEnabled": true,
-  "stateAdsEnabled": true,
   "districtAdsEnabled": true,
-  "cityAdsEnabled": true,
+  "generalAdsEnabled": true,
   "locationPriority": [
-    "city",
     "district",
-    "state",
-    "country",
     "general"
   ]
 }
