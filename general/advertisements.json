@@ -3,37 +3,868 @@
   "enabled": true,
   "advertisements": [
     {
-      "id": "GEN-QA-001",
+      "id": "GEN-000001",
       "enabled": true,
       "adType": "native",
       "category": "shopping",
-      "priority": 999,
-      "advertiserId": "ADV-QA-001",
-      "advertiser": "General QA",
+      "priority": 100,
+      "advertiserId": "ADV-000001",
+      "advertiser": "Amazon India",
       "content": {
         "en": {
-          "title": "General QA advertisement",
-          "description": "Fictional test only"
+          "title": "Shopping – Amazon India",
+          "description": "View public information and check current availability."
         },
         "ta": {
-          "title": "பொது சோதனை விளம்பரம்",
-          "description": "சோதனைக்கான மாதிரி மட்டும்"
+          "title": "ஷாப்பிங் – Amazon India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
         }
       },
-      "startDate": "2026-12-01",
-      "endDate": "2027-01-31",
-      "location": {
-        "address": "Sample venue",
-        "city": "Pudukkottai",
-        "district": "Pudukkottai",
-        "state": "Tamil Nadu",
-        "country": "India",
-        "localCity": "புதுக்கோட்டை",
-        "localState": "தமிழ்நாடு"
+      "contact": {
+        "website": "https://www.amazon.in"
       },
-      "pricing": {
-        "discountPercent": 30
-      }
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000002",
+      "enabled": true,
+      "adType": "banner",
+      "category": "groceries",
+      "priority": 99,
+      "advertiserId": "ADV-000002",
+      "advertiser": "BigBasket",
+      "content": {
+        "en": {
+          "title": "Groceries – BigBasket",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மளிகை – BigBasket",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.bigbasket.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000003",
+      "enabled": true,
+      "adType": "native",
+      "category": "jewellery",
+      "priority": 98,
+      "advertiserId": "ADV-000003",
+      "advertiser": "Tanishq",
+      "content": {
+        "en": {
+          "title": "Jewellery – Tanishq",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "நகைகள் – Tanishq",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.tanishq.co.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000004",
+      "enabled": true,
+      "adType": "banner",
+      "category": "fashion",
+      "priority": 97,
+      "advertiserId": "ADV-000004",
+      "advertiser": "Myntra",
+      "content": {
+        "en": {
+          "title": "Fashion – Myntra",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "ஆடைகள் – Myntra",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.myntra.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000005",
+      "enabled": true,
+      "adType": "native",
+      "category": "electronics",
+      "priority": 96,
+      "advertiserId": "ADV-000005",
+      "advertiser": "Croma",
+      "content": {
+        "en": {
+          "title": "Electronics – Croma",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மின்னணு சாதனங்கள் – Croma",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.croma.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000006",
+      "enabled": true,
+      "adType": "banner",
+      "category": "furniture",
+      "priority": 95,
+      "advertiserId": "ADV-000006",
+      "advertiser": "IKEA India",
+      "content": {
+        "en": {
+          "title": "Furniture – IKEA India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மரச்சாமான்கள் – IKEA India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.ikea.com/in/en/"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000007",
+      "enabled": true,
+      "adType": "native",
+      "category": "automobile",
+      "priority": 94,
+      "advertiserId": "ADV-000007",
+      "advertiser": "Maruti Suzuki",
+      "content": {
+        "en": {
+          "title": "Automobile – Maruti Suzuki",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வாகனங்கள் – Maruti Suzuki",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.marutisuzuki.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000008",
+      "enabled": true,
+      "adType": "banner",
+      "category": "restaurants",
+      "priority": 93,
+      "advertiserId": "ADV-000008",
+      "advertiser": "Domino's India",
+      "content": {
+        "en": {
+          "title": "Restaurants – Domino's India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "உணவகங்கள் – Domino's India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.dominos.co.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000009",
+      "enabled": true,
+      "adType": "native",
+      "category": "movies",
+      "priority": 92,
+      "advertiserId": "ADV-000009",
+      "advertiser": "BookMyShow",
+      "content": {
+        "en": {
+          "title": "Movies – BookMyShow",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "திரைப்படங்கள் – BookMyShow",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://in.bookmyshow.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000010",
+      "enabled": true,
+      "adType": "banner",
+      "category": "events",
+      "priority": 91,
+      "advertiserId": "ADV-000009",
+      "advertiser": "BookMyShow",
+      "content": {
+        "en": {
+          "title": "Events – BookMyShow",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "நிகழ்ச்சிகள் – BookMyShow",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://in.bookmyshow.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000011",
+      "enabled": true,
+      "adType": "native",
+      "category": "concerts",
+      "priority": 90,
+      "advertiserId": "ADV-000009",
+      "advertiser": "BookMyShow",
+      "content": {
+        "en": {
+          "title": "Concerts – BookMyShow",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "இசை நிகழ்ச்சிகள் – BookMyShow",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://in.bookmyshow.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000012",
+      "enabled": true,
+      "adType": "banner",
+      "category": "sports",
+      "priority": 89,
+      "advertiserId": "ADV-000010",
+      "advertiser": "Decathlon India",
+      "content": {
+        "en": {
+          "title": "Sports – Decathlon India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "விளையாட்டு – Decathlon India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.decathlon.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000013",
+      "enabled": true,
+      "adType": "native",
+      "category": "festivals",
+      "priority": 88,
+      "advertiserId": "ADV-000011",
+      "advertiser": "Tamil Nadu Tourism",
+      "content": {
+        "en": {
+          "title": "Festivals – Tamil Nadu Tourism",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "திருவிழாக்கள் – Tamil Nadu Tourism",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://tamilnadutourism.tn.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000014",
+      "enabled": true,
+      "adType": "banner",
+      "category": "exhibitions",
+      "priority": 87,
+      "advertiserId": "ADV-000012",
+      "advertiser": "India Trade Promotion Organisation",
+      "content": {
+        "en": {
+          "title": "Exhibitions – India Trade Promotion Organisation",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "கண்காட்சிகள் – India Trade Promotion Organisation",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://indiatradefair.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000015",
+      "enabled": true,
+      "adType": "native",
+      "category": "temple_events",
+      "priority": 86,
+      "advertiserId": "ADV-000013",
+      "advertiser": "Tamil Nadu HR&CE",
+      "content": {
+        "en": {
+          "title": "Temple Events – Tamil Nadu HR&CE",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "கோவில் நிகழ்ச்சிகள் – Tamil Nadu HR&CE",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://hrce.tn.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000016",
+      "enabled": false,
+      "adType": "banner",
+      "category": "political",
+      "priority": 85,
+      "advertiserId": "ADV-000014",
+      "advertiser": "Election Commission of India",
+      "content": {
+        "en": {
+          "title": "Political Meetings – Election Commission of India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "அரசியல் கூட்டங்கள் – Election Commission of India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://eci.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000017",
+      "enabled": true,
+      "adType": "native",
+      "category": "real_estate",
+      "priority": 84,
+      "advertiserId": "ADV-000015",
+      "advertiser": "99acres",
+      "content": {
+        "en": {
+          "title": "Real Estate – 99acres",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "ரியல் எஸ்டேட் – 99acres",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.99acres.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000018",
+      "enabled": true,
+      "adType": "banner",
+      "category": "rental",
+      "priority": 83,
+      "advertiserId": "ADV-000016",
+      "advertiser": "NoBroker",
+      "content": {
+        "en": {
+          "title": "House Rental – NoBroker",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வாடகை வீடுகள் – NoBroker",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.nobroker.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000019",
+      "enabled": true,
+      "adType": "native",
+      "category": "land_sale",
+      "priority": 82,
+      "advertiserId": "ADV-000017",
+      "advertiser": "Magicbricks",
+      "content": {
+        "en": {
+          "title": "Land Sale – Magicbricks",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "நில விற்பனை – Magicbricks",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.magicbricks.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000020",
+      "enabled": true,
+      "adType": "banner",
+      "category": "commercial",
+      "priority": 81,
+      "advertiserId": "ADV-000015",
+      "advertiser": "99acres",
+      "content": {
+        "en": {
+          "title": "Commercial Property – 99acres",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வணிக சொத்துகள் – 99acres",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.99acres.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000021",
+      "enabled": true,
+      "adType": "native",
+      "category": "hostels",
+      "priority": 80,
+      "advertiserId": "ADV-000018",
+      "advertiser": "Zolo",
+      "content": {
+        "en": {
+          "title": "Hostels – Zolo",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "விடுதிகள் – Zolo",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://zolostays.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000022",
+      "enabled": true,
+      "adType": "banner",
+      "category": "hotels",
+      "priority": 79,
+      "advertiserId": "ADV-000019",
+      "advertiser": "MakeMyTrip",
+      "content": {
+        "en": {
+          "title": "Hotels – MakeMyTrip",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "ஹோட்டல்கள் – MakeMyTrip",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.makemytrip.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000023",
+      "enabled": true,
+      "adType": "native",
+      "category": "marriage_halls",
+      "priority": 78,
+      "advertiserId": "ADV-000020",
+      "advertiser": "WeddingWire India",
+      "content": {
+        "en": {
+          "title": "Marriage Halls – WeddingWire India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "திருமண மண்டபங்கள் – WeddingWire India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.weddingwire.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000024",
+      "enabled": true,
+      "adType": "banner",
+      "category": "construction",
+      "priority": 77,
+      "advertiserId": "ADV-000021",
+      "advertiser": "UltraTech Cement",
+      "content": {
+        "en": {
+          "title": "Construction – UltraTech Cement",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "கட்டுமானம் – UltraTech Cement",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.ultratechcement.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000025",
+      "enabled": true,
+      "adType": "native",
+      "category": "healthcare",
+      "priority": 76,
+      "advertiserId": "ADV-000022",
+      "advertiser": "Apollo Hospitals",
+      "content": {
+        "en": {
+          "title": "Healthcare – Apollo Hospitals",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மருத்துவம் – Apollo Hospitals",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.apollohospitals.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000026",
+      "enabled": true,
+      "adType": "banner",
+      "category": "education",
+      "priority": 75,
+      "advertiserId": "ADV-000023",
+      "advertiser": "SWAYAM",
+      "content": {
+        "en": {
+          "title": "Education – SWAYAM",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "கல்வி – SWAYAM",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://swayam.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000027",
+      "enabled": true,
+      "adType": "native",
+      "category": "jobs",
+      "priority": 74,
+      "advertiserId": "ADV-000024",
+      "advertiser": "Naukri",
+      "content": {
+        "en": {
+          "title": "Jobs – Naukri",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வேலைவாய்ப்புகள் – Naukri",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.naukri.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000028",
+      "enabled": true,
+      "adType": "banner",
+      "category": "travel",
+      "priority": 73,
+      "advertiserId": "ADV-000025",
+      "advertiser": "IRCTC",
+      "content": {
+        "en": {
+          "title": "Travel – IRCTC",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "பயணம் – IRCTC",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://irctc.co.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000029",
+      "enabled": true,
+      "adType": "native",
+      "category": "agriculture",
+      "priority": 72,
+      "advertiserId": "ADV-000026",
+      "advertiser": "Mahindra Tractors",
+      "content": {
+        "en": {
+          "title": "Agriculture – Mahindra Tractors",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "விவசாயம் – Mahindra Tractors",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.mahindratractor.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000030",
+      "enabled": true,
+      "adType": "banner",
+      "category": "beauty",
+      "priority": 71,
+      "advertiserId": "ADV-000027",
+      "advertiser": "Nykaa",
+      "content": {
+        "en": {
+          "title": "Beauty – Nykaa",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "அழகு – Nykaa",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.nykaa.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000031",
+      "enabled": true,
+      "adType": "native",
+      "category": "home_services",
+      "priority": 70,
+      "advertiserId": "ADV-000028",
+      "advertiser": "Urban Company",
+      "content": {
+        "en": {
+          "title": "Home Services – Urban Company",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வீட்டு சேவைகள் – Urban Company",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.urbancompany.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000032",
+      "enabled": true,
+      "adType": "banner",
+      "category": "public_notices",
+      "priority": 69,
+      "advertiserId": "ADV-000029",
+      "advertiser": "National Portal of India",
+      "content": {
+        "en": {
+          "title": "Public Notices – National Portal of India",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "பொது அறிவிப்புகள் – National Portal of India",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.india.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000033",
+      "enabled": true,
+      "adType": "native",
+      "category": "blood_donation",
+      "priority": 68,
+      "advertiserId": "ADV-000030",
+      "advertiser": "e-RaktKosh",
+      "content": {
+        "en": {
+          "title": "Blood Donation – e-RaktKosh",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "இரத்த தானம் – e-RaktKosh",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://eraktkosh.mohfw.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000034",
+      "enabled": true,
+      "adType": "banner",
+      "category": "community",
+      "priority": 67,
+      "advertiserId": "ADV-000031",
+      "advertiser": "MyGov",
+      "content": {
+        "en": {
+          "title": "Community – MyGov",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "சமூக நிகழ்வுகள் – MyGov",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.mygov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000035",
+      "enabled": true,
+      "adType": "native",
+      "category": "business_services",
+      "priority": 66,
+      "advertiserId": "ADV-000032",
+      "advertiser": "IndiaMART",
+      "content": {
+        "en": {
+          "title": "Business Services – IndiaMART",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வணிக சேவைகள் – IndiaMART",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.indiamart.com"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "GEN-000036",
+      "enabled": true,
+      "adType": "banner",
+      "category": "other",
+      "priority": 65,
+      "advertiserId": "ADV-000033",
+      "advertiser": "India Post",
+      "content": {
+        "en": {
+          "title": "Others – India Post",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மற்றவை – India Post",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.indiapost.gov.in"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
     }
   ]
 }
