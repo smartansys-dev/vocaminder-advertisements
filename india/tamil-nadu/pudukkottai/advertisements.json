@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "advertisements": [
+		{
+		  "id": "IN-TN-PDK-EVENT-001",
+		  "enabled": true,
+		  "adType": "native",
+		  "category": "events",
+		  "subcategory": "cultural",
+		  "priority": 100,
+		  "advertiserId": "ADV-000001",
+		  "advertiser": "Sample Event Organizer",
+		  "content": {
+			"en": {
+			  "title": "District Cultural Festival",
+			  "description": "Music, food and family entertainment"
+			},
+			"ta": {
+			  "title": "மாவட்ட கலாச்சார விழா",
+			  "description": "இசை, உணவு மற்றும் குடும்ப பொழுதுபோக்கு"
+			}
+		  },
+		  "location": {
+			"address": "Exhibition Ground",
+			"city": "Pudukkottai",
+			"district": "Pudukkottai",
+			"state": "Tamil Nadu",
+			"country": "India",
+			"localCity": "புதுக்கோட்டை",
+			"localState": "தமிழ்நாடு"
+		  },
+		  "contact": {
+			"website": "https://example.com",
+			"instagram": null,
+			"whatsapp": null,
+			"phone": null
+		  },
+		  "event": {
+			"startDateTime": "2026-12-25T18:00:00+05:30",
+			"endDateTime": "2026-12-25T22:00:00+05:30",
+			"ticketUrl": "https://example.com/tickets",
+			"freeEntry": false
+		  },
+		  "pricing": {
+			"amount": 150,
+			"currency": "INR",
+			"unit": "person",
+			"negotiable": false
+		  },
+		  "image": null,
+		  "logo": null,
+		  "startDate": "2026-12-07",
+		  "endDate": "2026-12-25"
+		}
+  ]
+}

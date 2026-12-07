@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "shopping",
+      "enabled": true,
+      "sortOrder": 1,
+      "icon": "shopping",
+      "name": {
+        "en": "Shopping",
+        "ta": "ஷாப்பிங்"
+      }
+    },
+    {
+      "id": "groceries",
+      "enabled": true,
+      "sortOrder": 2,
+      "icon": "groceries",
+      "name": {
+        "en": "Groceries",
+        "ta": "மளிகை"
+      }
+    },
+    {
+      "id": "jewellery",
+      "enabled": true,
+      "sortOrder": 3,
+      "icon": "jewellery",
+      "name": {
+        "en": "Jewellery",
+        "ta": "நகைகள்"
+      }
+    },
+    {
+      "id": "fashion",
+      "enabled": true,
+      "sortOrder": 4,
+      "icon": "fashion",
+      "name": {
+        "en": "Fashion",
+        "ta": "ஆடைகள்"
+      }
+    },
+    {
+      "id": "electronics",
+      "enabled": true,
+      "sortOrder": 5,
+      "icon": "electronics",
+      "name": {
+        "en": "Electronics",
+        "ta": "மின்னணு சாதனங்கள்"
+      }
+    },
+    {
+      "id": "furniture",
+      "enabled": true,
+      "sortOrder": 6,
+      "icon": "furniture",
+      "name": {
+        "en": "Furniture",
+        "ta": "மரச்சாமான்கள்"
+      }
+    },
+    {
+      "id": "automobile",
+      "enabled": true,
+      "sortOrder": 7,
+      "icon": "automobile",
+      "name": {
+        "en": "Automobile",
+        "ta": "வாகனங்கள்"
+      }
+    },
+    {
+      "id": "restaurants",
+      "enabled": true,
+      "sortOrder": 8,
+      "icon": "restaurants",
+      "name": {
+        "en": "Restaurants",
+        "ta": "உணவகங்கள்"
+      }
+    },
+    {
+      "id": "movies",
+      "enabled": true,
+      "sortOrder": 9,
+      "icon": "movies",
+      "name": {
+        "en": "Movies",
+        "ta": "திரைப்படங்கள்"
+      }
+    },
+    {
+      "id": "events",
+      "enabled": true,
+      "sortOrder": 10,
+      "icon": "events",
+      "name": {
+        "en": "Events",
+        "ta": "நிகழ்ச்சிகள்"
+      }
+    },
+    {
+      "id": "concerts",
+      "enabled": true,
+      "sortOrder": 11,
+      "icon": "concerts",
+      "name": {
+        "en": "Concerts",
+        "ta": "இசை நிகழ்ச்சிகள்"
+      }
+    },
+    {
+      "id": "sports",
+      "enabled": true,
+      "sortOrder": 12,
+      "icon": "sports",
+      "name": {
+        "en": "Sports",
+        "ta": "விளையாட்டு"
+      }
+    },
+    {
+      "id": "festivals",
+      "enabled": true,
+      "sortOrder": 13,
+      "icon": "festivals",
+      "name": {
+        "en": "Festivals",
+        "ta": "திருவிழாக்கள்"
+      }
+    },
+    {
+      "id": "exhibitions",
+      "enabled": true,
+      "sortOrder": 14,
+      "icon": "exhibitions",
+      "name": {
+        "en": "Exhibitions",
+        "ta": "கண்காட்சிகள்"
+      }
+    },
+    {
+      "id": "temple_events",
+      "enabled": true,
+      "sortOrder": 15,
+      "icon": "temple_events",
+      "name": {
+        "en": "Temple Events",
+        "ta": "கோவில் நிகழ்ச்சிகள்"
+      }
+    },
+    {
+      "id": "political",
+      "enabled": true,
+      "sortOrder": 16,
+      "icon": "political",
+      "name": {
+        "en": "Political Meetings",
+        "ta": "அரசியல் கூட்டங்கள்"
+      }
+    },
+    {
+      "id": "real_estate",
+      "enabled": true,
+      "sortOrder": 17,
+      "icon": "real_estate",
+      "name": {
+        "en": "Real Estate",
+        "ta": "ரியல் எஸ்டேட்"
+      }
+    },
+    {
+      "id": "rental",
+      "enabled": true,
+      "sortOrder": 18,
+      "icon": "rental",
+      "name": {
+        "en": "House Rental",
+        "ta": "வாடகை வீடுகள்"
+      }
+    },
+    {
+      "id": "land_sale",
+      "enabled": true,
+      "sortOrder": 19,
+      "icon": "land_sale",
+      "name": {
+        "en": "Land Sale",
+        "ta": "நில விற்பனை"
+      }
+    },
+    {
+      "id": "commercial",
+      "enabled": true,
+      "sortOrder": 20,
+      "icon": "commercial",
+      "name": {
+        "en": "Commercial Property",
+        "ta": "வணிக சொத்துகள்"
+      }
+    },
+    {
+      "id": "hostels",
+      "enabled": true,
+      "sortOrder": 21,
+      "icon": "hostels",
+      "name": {
+        "en": "Hostels",
+        "ta": "விடுதிகள்"
+      }
+    },
+    {
+      "id": "hotels",
+      "enabled": true,
+      "sortOrder": 22,
+      "icon": "hotels",
+      "name": {
+        "en": "Hotels",
+        "ta": "ஹோட்டல்கள்"
+      }
+    },
+    {
+      "id": "marriage_halls",
+      "enabled": true,
+      "sortOrder": 23,
+      "icon": "marriage_halls",
+      "name": {
+        "en": "Marriage Halls",
+        "ta": "திருமண மண்டபங்கள்"
+      }
+    },
+    {
+      "id": "construction",
+      "enabled": true,
+      "sortOrder": 24,
+      "icon": "construction",
+      "name": {
+        "en": "Construction",
+        "ta": "கட்டுமானம்"
+      }
+    },
+    {
+      "id": "healthcare",
+      "enabled": true,
+      "sortOrder": 25,
+      "icon": "healthcare",
+      "name": {
+        "en": "Healthcare",
+        "ta": "மருத்துவம்"
+      }
+    },
+    {
+      "id": "education",
+      "enabled": true,
+      "sortOrder": 26,
+      "icon": "education",
+      "name": {
+        "en": "Education",
+        "ta": "கல்வி"
+      }
+    },
+    {
+      "id": "jobs",
+      "enabled": true,
+      "sortOrder": 27,
+      "icon": "jobs",
+      "name": {
+        "en": "Jobs",
+        "ta": "வேலைவாய்ப்புகள்"
+      }
+    },
+    {
+      "id": "travel",
+      "enabled": true,
+      "sortOrder": 28,
+      "icon": "travel",
+      "name": {
+        "en": "Travel",
+        "ta": "பயணம்"
+      }
+    },
+    {
+      "id": "agriculture",
+      "enabled": true,
+      "sortOrder": 29,
+      "icon": "agriculture",
+      "name": {
+        "en": "Agriculture",
+        "ta": "விவசாயம்"
+      }
+    },
+    {
+      "id": "beauty",
+      "enabled": true,
+      "sortOrder": 30,
+      "icon": "beauty",
+      "name": {
+        "en": "Beauty",
+        "ta": "அழகு"
+      }
+    },
+    {
+      "id": "home_services",
+      "enabled": true,
+      "sortOrder": 31,
+      "icon": "home_services",
+      "name": {
+        "en": "Home Services",
+        "ta": "வீட்டு சேவைகள்"
+      }
+    },
+    {
+      "id": "public_notices",
+      "enabled": true,
+      "sortOrder": 32,
+      "icon": "public_notices",
+      "name": {
+        "en": "Public Notices",
+        "ta": "பொது அறிவிப்புகள்"
+      }
+    },
+    {
+      "id": "blood_donation",
+      "enabled": true,
+      "sortOrder": 33,
+      "icon": "blood_donation",
+      "name": {
+        "en": "Blood Donation",
+        "ta": "இரத்த தானம்"
+      }
+    },
+    {
+      "id": "community",
+      "enabled": true,
+      "sortOrder": 34,
+      "icon": "community",
+      "name": {
+        "en": "Community",
+        "ta": "சமூக நிகழ்வுகள்"
+      }
+    },
+    {
+      "id": "business_services",
+      "enabled": true,
+      "sortOrder": 35,
+      "icon": "business_services",
+      "name": {
+        "en": "Business Services",
+        "ta": "வணிக சேவைகள்"
+      }
+    },
+    {
+      "id": "other",
+      "enabled": true,
+      "sortOrder": 36,
+      "icon": "other",
+      "name": {
+        "en": "Others",
+        "ta": "மற்றவை"
+      }
+    }
+  ]
+}

@@ -9,5 +9,10 @@
   "locationPriority": [
     "district",
     "general"
-  ]
+  ],
+  "categorySettings": {
+    "political": {
+      "enabled": false
+    }
+  }
 }
