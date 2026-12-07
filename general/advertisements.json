@@ -7,17 +7,18 @@
       "id": "GENERAL-TEST-001",
       "enabled": true,
       "adType": "native",
+      "offerType": "online",
       "priority": 100,
-      "advertiser": "VocaMinder",
+      "advertiser": "Online Shopping Centre",
       "content": {
         "en": {
-          "title": "Special Offers",
-          "description": "Discover offers in your area.",
+          "title": "Online Shopping Offers",
+          "description": "Save up to 50% on selected products.",
           "buttonText": "View offers"
         },
         "ta": {
-          "title": "சிறப்பு சலுகைகள்",
-          "description": "உங்கள் பகுதியில் உள்ள சலுகைகள்.",
+          "title": "ஆன்லைன் சலுகைகள்",
+          "description": "50% வரை தள்ளுபடி",
           "buttonText": "சலுகைகளைப் பார்க்க"
         }
       },
@@ -29,21 +30,34 @@
       "id": "GENERAL-TEST-002",
       "enabled": true,
       "adType": "native",
+      "offerType": "in_store",
       "priority": 90,
-      "advertiser": "Local Shopping Centre",
+      "advertiser": "Sample Shopping Centre",
+      "location": {
+        "address": "123 Main Road",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "postalCode": "622001",
+        "localAddress": "123 மெயின் ரோடு",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு",
+        "latitude": null,
+        "longitude": null
+      },
       "content": {
         "en": {
-          "title": "Weekend Shopping",
-          "description": "Explore our latest shopping offers.",
+          "title": "Special Shopping Offers",
+          "description": "Up to 30% discount in our store.",
           "buttonText": "View offers"
         },
         "ta": {
-          "title": "வார இறுதி சலுகைகள்",
-          "description": "எங்கள் புதிய சலுகைகளைப் பாருங்கள்.",
+          "title": "சிறப்பு சலுகைகள்",
+          "description": "30% வரை தள்ளுபடி",
           "buttonText": "சலுகைகளைப் பார்க்க"
         }
       },
-      "actionUrl": "https://example.com",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31"
     },
@@ -51,17 +65,26 @@
       "id": "GENERAL-TEST-003",
       "enabled": true,
       "adType": "native",
+      "offerType": "both",
       "priority": 80,
-      "advertiser": "Local Restaurant",
+      "advertiser": "Sample Restaurant",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
       "content": {
         "en": {
           "title": "Restaurant Offers",
-          "description": "Enjoy delicious food with your family.",
+          "description": "Order online or visit our restaurant.",
           "buttonText": "View offers"
         },
         "ta": {
           "title": "உணவக சலுகைகள்",
-          "description": "குடும்பத்துடன் சுவையான உணவை ரசியுங்கள்.",
+          "description": "ஆன்லைனில் ஆர்டர் செய்யுங்கள் அல்லது நேரில் வாருங்கள்.",
           "buttonText": "சலுகைகளைப் பார்க்க"
         }
       },
