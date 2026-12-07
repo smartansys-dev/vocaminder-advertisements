@@ -3,26 +3,983 @@
   "enabled": true,
   "advertisements": [
     {
-      "id": "DEMO-001",
-      "enabled": false,
+      "id": "PDK-QA-001",
+      "enabled": true,
       "adType": "native",
-      "priority": 100,
-      "advertiser": "Sample business",
+      "category": "shopping",
+      "priority": 999,
+      "advertiserId": "ADV-QA-001",
+      "advertiser": "VocaMinder QA - Shopping",
       "content": {
         "en": {
-          "title": "Sample offer",
-          "description": "Example only",
-          "buttonText": "View offer"
+          "title": "Shopping - Test advertisement",
+          "description": "Fictional QA sample only"
         },
         "ta": {
-          "title": "மாதிரி சலுகை",
-          "description": "உதாரணம் மட்டும்",
-          "buttonText": "சலுகைகளைப் பார்க்க"
+          "title": "ஷாப்பிங் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
         }
       },
-      "actionUrl": "https://example.com",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-31"
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "pricing": {
+        "discountPercent": 30
+      }
+    },
+    {
+      "id": "PDK-QA-002",
+      "enabled": true,
+      "adType": "banner",
+      "category": "groceries",
+      "priority": 998,
+      "advertiserId": "ADV-QA-002",
+      "advertiser": "VocaMinder QA - Groceries",
+      "content": {
+        "en": {
+          "title": "Groceries - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "மளிகை - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "discountPercent": 30
+      }
+    },
+    {
+      "id": "PDK-QA-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "jewellery",
+      "priority": 997,
+      "advertiserId": "ADV-QA-003",
+      "advertiser": "VocaMinder QA - Jewellery",
+      "content": {
+        "en": {
+          "title": "Jewellery - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "நகைகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-004",
+      "enabled": true,
+      "adType": "banner",
+      "category": "fashion",
+      "priority": 996,
+      "advertiserId": "ADV-QA-004",
+      "advertiser": "VocaMinder QA - Fashion",
+      "content": {
+        "en": {
+          "title": "Fashion - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "ஆடைகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "pricing": {
+        "discountPercent": 30
+      }
+    },
+    {
+      "id": "PDK-QA-005",
+      "enabled": true,
+      "adType": "native",
+      "category": "electronics",
+      "priority": 995,
+      "advertiserId": "ADV-QA-005",
+      "advertiser": "VocaMinder QA - Electronics",
+      "content": {
+        "en": {
+          "title": "Electronics - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "மின்னணு சாதனங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-006",
+      "enabled": true,
+      "adType": "banner",
+      "category": "furniture",
+      "priority": 994,
+      "advertiserId": "ADV-QA-006",
+      "advertiser": "VocaMinder QA - Furniture",
+      "content": {
+        "en": {
+          "title": "Furniture - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "மரச்சாமான்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-007",
+      "enabled": true,
+      "adType": "native",
+      "category": "automobile",
+      "priority": 993,
+      "advertiserId": "ADV-QA-007",
+      "advertiser": "VocaMinder QA - Automobile",
+      "content": {
+        "en": {
+          "title": "Automobile - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வாகனங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-008",
+      "enabled": true,
+      "adType": "banner",
+      "category": "restaurants",
+      "priority": 992,
+      "advertiserId": "ADV-QA-008",
+      "advertiser": "VocaMinder QA - Restaurants",
+      "content": {
+        "en": {
+          "title": "Restaurants - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "உணவகங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-009",
+      "enabled": true,
+      "adType": "native",
+      "category": "movies",
+      "priority": 991,
+      "advertiserId": "ADV-QA-009",
+      "advertiser": "VocaMinder QA - Movies",
+      "content": {
+        "en": {
+          "title": "Movies - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "திரைப்படங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-010",
+      "enabled": true,
+      "adType": "banner",
+      "category": "events",
+      "priority": 990,
+      "advertiserId": "ADV-QA-010",
+      "advertiser": "VocaMinder QA - Events",
+      "content": {
+        "en": {
+          "title": "Events - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "நிகழ்ச்சிகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-011",
+      "enabled": true,
+      "adType": "native",
+      "category": "concerts",
+      "priority": 989,
+      "advertiserId": "ADV-QA-011",
+      "advertiser": "VocaMinder QA - Concerts",
+      "content": {
+        "en": {
+          "title": "Concerts - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "இசை நிகழ்ச்சிகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-012",
+      "enabled": true,
+      "adType": "banner",
+      "category": "sports",
+      "priority": 988,
+      "advertiserId": "ADV-QA-012",
+      "advertiser": "VocaMinder QA - Sports",
+      "content": {
+        "en": {
+          "title": "Sports - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "விளையாட்டு - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-013",
+      "enabled": true,
+      "adType": "native",
+      "category": "festivals",
+      "priority": 987,
+      "advertiserId": "ADV-QA-013",
+      "advertiser": "VocaMinder QA - Festivals",
+      "content": {
+        "en": {
+          "title": "Festivals - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "திருவிழாக்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-014",
+      "enabled": true,
+      "adType": "banner",
+      "category": "exhibitions",
+      "priority": 986,
+      "advertiserId": "ADV-QA-014",
+      "advertiser": "VocaMinder QA - Exhibitions",
+      "content": {
+        "en": {
+          "title": "Exhibitions - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "கண்காட்சிகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-015",
+      "enabled": true,
+      "adType": "native",
+      "category": "temple_events",
+      "priority": 985,
+      "advertiserId": "ADV-QA-015",
+      "advertiser": "VocaMinder QA - Temple Events",
+      "content": {
+        "en": {
+          "title": "Temple Events - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "கோவில் நிகழ்ச்சிகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-016",
+      "enabled": true,
+      "adType": "banner",
+      "category": "political",
+      "priority": 984,
+      "advertiserId": "ADV-QA-016",
+      "advertiser": "VocaMinder QA - Political Meetings",
+      "content": {
+        "en": {
+          "title": "Political Meetings - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "அரசியல் கூட்டங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "event": {
+        "startDateTime": "2027-01-25T18:00:00+05:30",
+        "endDateTime": "2027-01-25T22:00:00+05:30",
+        "freeEntry": true
+      }
+    },
+    {
+      "id": "PDK-QA-017",
+      "enabled": true,
+      "adType": "native",
+      "category": "real_estate",
+      "priority": 983,
+      "advertiserId": "ADV-QA-017",
+      "advertiser": "VocaMinder QA - Real Estate",
+      "content": {
+        "en": {
+          "title": "Real Estate - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "ரியல் எஸ்டேட் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1500000,
+        "currency": "INR",
+        "unit": "total",
+        "negotiable": true
+      }
+    },
+    {
+      "id": "PDK-QA-018",
+      "enabled": true,
+      "adType": "banner",
+      "category": "rental",
+      "priority": 982,
+      "advertiserId": "ADV-QA-018",
+      "advertiser": "VocaMinder QA - House Rental",
+      "content": {
+        "en": {
+          "title": "House Rental - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வாடகை வீடுகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 8000,
+        "currency": "INR",
+        "unit": "month",
+        "negotiable": true
+      }
+    },
+    {
+      "id": "PDK-QA-019",
+      "enabled": true,
+      "adType": "native",
+      "category": "land_sale",
+      "priority": 981,
+      "advertiserId": "ADV-QA-019",
+      "advertiser": "VocaMinder QA - Land Sale",
+      "content": {
+        "en": {
+          "title": "Land Sale - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "நில விற்பனை - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      },
+      "pricing": {
+        "amount": 1500000,
+        "currency": "INR",
+        "unit": "total",
+        "negotiable": true
+      }
+    },
+    {
+      "id": "PDK-QA-020",
+      "enabled": true,
+      "adType": "banner",
+      "category": "commercial",
+      "priority": 980,
+      "advertiserId": "ADV-QA-020",
+      "advertiser": "VocaMinder QA - Commercial Property",
+      "content": {
+        "en": {
+          "title": "Commercial Property - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வணிக சொத்துகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1500000,
+        "currency": "INR",
+        "unit": "total",
+        "negotiable": true
+      }
+    },
+    {
+      "id": "PDK-QA-021",
+      "enabled": true,
+      "adType": "native",
+      "category": "hostels",
+      "priority": 979,
+      "advertiserId": "ADV-QA-021",
+      "advertiser": "VocaMinder QA - Hostels",
+      "content": {
+        "en": {
+          "title": "Hostels - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "விடுதிகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 8000,
+        "currency": "INR",
+        "unit": "month",
+        "negotiable": true
+      }
+    },
+    {
+      "id": "PDK-QA-022",
+      "enabled": true,
+      "adType": "banner",
+      "category": "hotels",
+      "priority": 978,
+      "advertiserId": "ADV-QA-022",
+      "advertiser": "VocaMinder QA - Hotels",
+      "content": {
+        "en": {
+          "title": "Hotels - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "ஹோட்டல்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-023",
+      "enabled": true,
+      "adType": "native",
+      "category": "marriage_halls",
+      "priority": 977,
+      "advertiserId": "ADV-QA-023",
+      "advertiser": "VocaMinder QA - Marriage Halls",
+      "content": {
+        "en": {
+          "title": "Marriage Halls - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "திருமண மண்டபங்கள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-024",
+      "enabled": true,
+      "adType": "banner",
+      "category": "construction",
+      "priority": 976,
+      "advertiserId": "ADV-QA-024",
+      "advertiser": "VocaMinder QA - Construction",
+      "content": {
+        "en": {
+          "title": "Construction - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "கட்டுமானம் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-025",
+      "enabled": true,
+      "adType": "native",
+      "category": "healthcare",
+      "priority": 975,
+      "advertiserId": "ADV-QA-025",
+      "advertiser": "VocaMinder QA - Healthcare",
+      "content": {
+        "en": {
+          "title": "Healthcare - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "மருத்துவம் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-026",
+      "enabled": true,
+      "adType": "banner",
+      "category": "education",
+      "priority": 974,
+      "advertiserId": "ADV-QA-026",
+      "advertiser": "VocaMinder QA - Education",
+      "content": {
+        "en": {
+          "title": "Education - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "கல்வி - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-027",
+      "enabled": true,
+      "adType": "native",
+      "category": "jobs",
+      "priority": 973,
+      "advertiserId": "ADV-QA-027",
+      "advertiser": "VocaMinder QA - Jobs",
+      "content": {
+        "en": {
+          "title": "Jobs - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வேலைவாய்ப்புகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-028",
+      "enabled": true,
+      "adType": "banner",
+      "category": "travel",
+      "priority": 972,
+      "advertiserId": "ADV-QA-028",
+      "advertiser": "VocaMinder QA - Travel",
+      "content": {
+        "en": {
+          "title": "Travel - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "பயணம் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-029",
+      "enabled": true,
+      "adType": "native",
+      "category": "agriculture",
+      "priority": 971,
+      "advertiserId": "ADV-QA-029",
+      "advertiser": "VocaMinder QA - Agriculture",
+      "content": {
+        "en": {
+          "title": "Agriculture - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "விவசாயம் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-030",
+      "enabled": true,
+      "adType": "banner",
+      "category": "beauty",
+      "priority": 970,
+      "advertiserId": "ADV-QA-030",
+      "advertiser": "VocaMinder QA - Beauty",
+      "content": {
+        "en": {
+          "title": "Beauty - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "அழகு - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-031",
+      "enabled": true,
+      "adType": "native",
+      "category": "home_services",
+      "priority": 969,
+      "advertiserId": "ADV-QA-031",
+      "advertiser": "VocaMinder QA - Home Services",
+      "content": {
+        "en": {
+          "title": "Home Services - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வீட்டு சேவைகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-032",
+      "enabled": true,
+      "adType": "banner",
+      "category": "public_notices",
+      "priority": 968,
+      "advertiserId": "ADV-QA-032",
+      "advertiser": "VocaMinder QA - Public Notices",
+      "content": {
+        "en": {
+          "title": "Public Notices - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "பொது அறிவிப்புகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-033",
+      "enabled": true,
+      "adType": "native",
+      "category": "blood_donation",
+      "priority": 967,
+      "advertiserId": "ADV-QA-033",
+      "advertiser": "VocaMinder QA - Blood Donation",
+      "content": {
+        "en": {
+          "title": "Blood Donation - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "இரத்த தானம் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
+    },
+    {
+      "id": "PDK-QA-034",
+      "enabled": true,
+      "adType": "banner",
+      "category": "community",
+      "priority": 966,
+      "advertiserId": "ADV-QA-034",
+      "advertiser": "VocaMinder QA - Community",
+      "content": {
+        "en": {
+          "title": "Community - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "சமூக நிகழ்வுகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "location": {
+        "address": "Sample venue",
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-QA-035",
+      "enabled": true,
+      "adType": "native",
+      "category": "business_services",
+      "priority": 965,
+      "advertiserId": "ADV-QA-035",
+      "advertiser": "VocaMinder QA - Business Services",
+      "content": {
+        "en": {
+          "title": "Business Services - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "வணிக சேவைகள் - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-QA-036",
+      "enabled": true,
+      "adType": "banner",
+      "category": "other",
+      "priority": 964,
+      "advertiserId": "ADV-QA-036",
+      "advertiser": "VocaMinder QA - Others",
+      "content": {
+        "en": {
+          "title": "Others - Test advertisement",
+          "description": "Fictional QA sample only"
+        },
+        "ta": {
+          "title": "மற்றவை - சோதனை விளம்பரம்",
+          "description": "சோதனைக்கான மாதிரி மட்டும்"
+        }
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "contact": {
+        "website": "https://example.com"
+      }
     }
   ]
 }
