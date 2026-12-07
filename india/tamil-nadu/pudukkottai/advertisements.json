@@ -3,6 +3,47 @@
   "enabled": true,
   "advertisements": [
     {
+      "id": "PDK-DEMO-CONTACT-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "events",
+      "priority": 999,
+      "advertiserId": "ADV-DEMO-CONTACT",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – All contact icons",
+          "description": "Layout preview only. Do not contact or book."
+        },
+        "ta": {
+          "title": "மாதிரி – அனைத்து தொடர்பு ஐகான்கள்",
+          "description": "வடிவமைப்பு சோதனை மட்டும். தொடர்பு கொள்ள வேண்டாம்."
+        }
+      },
+      "contact": {
+        "website": "https://example.com",
+        "instagram": "https://www.instagram.com/",
+        "whatsapp": "+12025550100",
+        "phone": "+12025550100",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/",
+        "email": "demo@example.com"
+      },
+      "event": {
+        "startDateTime": "2026-12-25T18:00:00+05:30",
+        "endDateTime": "2026-12-25T22:00:00+05:30",
+        "ticketUrl": "https://example.com/tickets"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-25",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India"
+      }
+    },
+    {
       "id": "PDK-000001",
       "enabled": true,
       "adType": "native",
