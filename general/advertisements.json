@@ -7,32 +7,9 @@
       "id": "GENERAL-TEST-001",
       "enabled": true,
       "adType": "native",
-      "offerType": "online",
       "priority": 100,
-      "advertiser": "Online Shopping Centre",
-      "content": {
-        "en": {
-          "title": "Online Shopping Offers",
-          "description": "Save up to 50% on selected products.",
-          "buttonText": "View offers"
-        },
-        "ta": {
-          "title": "ஆன்லைன் சலுகைகள்",
-          "description": "50% வரை தள்ளுபடி",
-          "buttonText": "சலுகைகளைப் பார்க்க"
-        }
-      },
-      "actionUrl": "https://example.com",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31"
-    },
-    {
-      "id": "GENERAL-TEST-002",
-      "enabled": true,
-      "adType": "native",
-      "offerType": "in_store",
-      "priority": 90,
-      "advertiser": "Sample Shopping Centre",
+      "advertiser": "Sri Shopping Centre",
+      "category": "shopping",
       "location": {
         "address": "123 Main Road",
         "city": "Pudukkottai",
@@ -44,51 +21,30 @@
         "localCity": "புதுக்கோட்டை",
         "localState": "தமிழ்நாடு",
         "latitude": null,
-        "longitude": null
+        "longitude": null,
+        "mapsUrl": null
+      },
+      "contact": {
+        "website": "https://example.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
       },
       "content": {
         "en": {
-          "title": "Special Shopping Offers",
-          "description": "Up to 30% discount in our store.",
-          "buttonText": "View offers"
+          "title": "Weekend Special Offers",
+          "description": "Up to 30% discount"
         },
         "ta": {
-          "title": "சிறப்பு சலுகைகள்",
-          "description": "30% வரை தள்ளுபடி",
-          "buttonText": "சலுகைகளைப் பார்க்க"
+          "title": "வார இறுதி சலுகைகள்",
+          "description": "30% வரை தள்ளுபடி"
         }
       },
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31"
-    },
-    {
-      "id": "GENERAL-TEST-003",
-      "enabled": true,
-      "adType": "native",
-      "offerType": "both",
-      "priority": 80,
-      "advertiser": "Sample Restaurant",
-      "location": {
-        "city": "Pudukkottai",
-        "district": "Pudukkottai",
-        "state": "Tamil Nadu",
-        "country": "India",
-        "localCity": "புதுக்கோட்டை",
-        "localState": "தமிழ்நாடு"
-      },
-      "content": {
-        "en": {
-          "title": "Restaurant Offers",
-          "description": "Order online or visit our restaurant.",
-          "buttonText": "View offers"
-        },
-        "ta": {
-          "title": "உணவக சலுகைகள்",
-          "description": "ஆன்லைனில் ஆர்டர் செய்யுங்கள் அல்லது நேரில் வாருங்கள்.",
-          "buttonText": "சலுகைகளைப் பார்க்க"
-        }
-      },
-      "actionUrl": "https://example.com",
+      "logo": null,
+      "image": null,
       "startDate": "2026-12-01",
       "endDate": "2026-12-31"
     }
