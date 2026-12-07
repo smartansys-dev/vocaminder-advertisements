@@ -30,8 +30,11 @@
         "email": "demo@example.com"
       },
       "event": {
-        "startDateTime": "2026-12-25T18:00:00+05:30",
-        "endDateTime": "2026-12-25T22:00:00+05:30",
+        "date": "2026-12-25",
+        "day": "Friday",
+        "startTime": "6PM",
+        "endTime": "10PM",
+        "zone": "IST",
         "ticketUrl": "https://example.com/tickets"
       },
       "startDate": "2026-12-07",
@@ -1181,8 +1184,11 @@
       },
       "contact": {},
       "event": {
-        "startDateTime": "2026-12-25T18:00:00+05:30",
-        "endDateTime": "2026-12-25T22:00:00+05:30"
+        "date": "2026-12-25",
+        "day": "Friday",
+        "startTime": "6PM",
+        "endTime": "10PM",
+        "zone": "IST"
       },
       "startDate": "2026-12-07",
       "endDate": "2026-12-25"
@@ -1207,8 +1213,11 @@
       },
       "contact": {},
       "event": {
-        "startDateTime": "2026-12-26T17:00:00+05:30",
-        "endDateTime": "2026-12-26T20:00:00+05:30"
+        "date": "2026-12-26",
+        "day": "Saturday",
+        "startTime": "5PM",
+        "endTime": "8PM",
+        "zone": "IST"
       },
       "startDate": "2026-12-07",
       "endDate": "2026-12-26"
@@ -1233,8 +1242,11 @@
       },
       "contact": {},
       "event": {
-        "startDateTime": "2026-12-27T09:00:00+05:30",
-        "endDateTime": "2026-12-27T12:00:00+05:30"
+        "date": "2026-12-27",
+        "day": "Sunday",
+        "startTime": "9AM",
+        "endTime": "12PM",
+        "zone": "IST"
       },
       "startDate": "2026-12-07",
       "endDate": "2026-12-27"
@@ -1259,8 +1271,11 @@
       },
       "contact": {},
       "event": {
-        "startDateTime": "2026-12-28T09:00:00+05:30",
-        "endDateTime": "2026-12-28T13:00:00+05:30"
+        "date": "2026-12-28",
+        "day": "Monday",
+        "startTime": "9AM",
+        "endTime": "1PM",
+        "zone": "IST"
       },
       "startDate": "2026-12-07",
       "endDate": "2026-12-28"
