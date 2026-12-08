@@ -4,7 +4,7 @@
   "advertisements": [
     {
       "id": "PDK-DEMO-CONTACT-001",
-      "enabled": false,
+      "enabled": true,
       "adType": "native",
       "category": "events",
       "priority": 999,
@@ -38,7 +38,7 @@
         "ticketUrl": "https://example.com/tickets"
       },
       "startDate": "2026-12-07",
-      "endDate": "2026-12-25",
+      "endDate": "2026-12-06",
       "location": {
         "city": "Pudukkottai",
         "district": "Pudukkottai",
