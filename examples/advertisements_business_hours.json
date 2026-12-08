@@ -1,0 +1,1561 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "advertisements": [
+    {
+      "id": "PDK-DEMO-CONTACT-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "events",
+      "priority": 999,
+      "advertiserId": "ADV-DEMO-CONTACT",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – All contact icons",
+          "description": "Layout preview only. Do not contact or book."
+        },
+        "ta": {
+          "title": "மாதிரி – அனைத்து தொடர்பு ஐகான்கள்",
+          "description": "வடிவமைப்பு சோதனை மட்டும். தொடர்பு கொள்ள வேண்டாம்."
+        }
+      },
+      "contact": {
+        "website": "https://example.com",
+        "instagram": "https://www.instagram.com/",
+        "whatsapp": "+12025550100",
+        "phone": "+12025550100",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/",
+        "email": "demo@example.com"
+      },
+      "event": {
+        "date": "2026-12-25",
+        "day": "Friday",
+        "startTime": "6PM",
+        "endTime": "10PM",
+        "zone": "IST",
+        "ticketUrl": "https://example.com/tickets"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-25",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India"
+      }
+    },
+    {
+      "id": "PDK-000001",
+      "enabled": true,
+      "adType": "native",
+      "category": "shopping",
+      "priority": 100,
+      "advertiserId": "ADV-000034",
+      "advertiser": "Singapore Shopping Centre",
+      "content": {
+        "en": {
+          "title": "Shopping – Singapore Shopping Centre",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "ஷாப்பிங் – Singapore Shopping Centre",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.tnurbantree.tn.gov.in/pudukottai/shopping-center/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "address": "East Main Street"
+      }
+    },
+    {
+      "id": "PDK-000002",
+      "enabled": true,
+      "adType": "banner",
+      "category": "groceries",
+      "priority": 99,
+      "advertiserId": "ADV-000035",
+      "advertiser": "Raja Mega Stores",
+      "content": {
+        "en": {
+          "title": "Groceries – Raja Mega Stores",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மளிகை – Raja Mega Stores",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.tnurbantree.tn.gov.in/pudukottai/shopping-center/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "address": "East 2nd Street"
+      }
+    },
+    {
+      "id": "PDK-000003",
+      "enabled": true,
+      "adType": "native",
+      "category": "jewellery",
+      "priority": 98,
+      "advertiserId": "ADV-000036",
+      "advertiser": "Jos Alukkas Jewellery",
+      "content": {
+        "en": {
+          "title": "Jewellery – Jos Alukkas Jewellery",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "நகைகள் – Jos Alukkas Jewellery",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.josalukkasonline.com/jewellery-store/pudukkottai",
+        "phone": "+914322232650",
+        "email": "pudukottai@alukkasgroup.com",
+        "instagram": null,
+        "whatsapp": null,
+        "facebook": null,
+        "youtube": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "address": "Keezha Raja Veedhi",
+        "postalCode": "622001",
+        "localAddress": "கீழ ராஜ வீதி",
+        "localCity": "புதுக்கோட்டை",
+        "localState": "தமிழ்நாடு"
+      }
+    },
+    {
+      "id": "PDK-000004",
+      "enabled": true,
+      "adType": "banner",
+      "category": "fashion",
+      "priority": 97,
+      "advertiserId": "ADV-000037",
+      "advertiser": "Tharagai Silk Centre",
+      "content": {
+        "en": {
+          "title": "Fashion – Tharagai Silk Centre",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "ஆடைகள் – Tharagai Silk Centre",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.tnurbantree.tn.gov.in/pudukottai/shopping-center/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "location": {
+        "city": "Pudukkottai",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India",
+        "address": "South 2nd Street"
+      }
+    },
+    {
+      "id": "PDK-000005",
+      "enabled": true,
+      "adType": "native",
+      "category": "electronics",
+      "priority": 96,
+      "advertiserId": "ADV-000005",
+      "advertiser": "Croma",
+      "content": {
+        "en": {
+          "title": "Electronics – Croma",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "மின்னணு சாதனங்கள் – Croma",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.croma.com",
+        "phone": "+914046517910",
+        "whatsapp": "+919452594525",
+        "email": "customersupport@croma.com",
+        "instagram": null,
+        "facebook": null,
+        "youtube": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000006",
+      "enabled": true,
+      "adType": "banner",
+      "category": "furniture",
+      "priority": 95,
+      "advertiserId": "ADV-000006",
+      "advertiser": "IKEA India",
+      "content": {
+        "en": {
+          "title": "Furniture – IKEA India",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "மரச்சாமான்கள் – IKEA India",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.ikea.com/in/en/",
+        "phone": "+9118004194532",
+        "whatsapp": "+917965088859",
+        "email": "customer.support.in@ikea.com",
+        "instagram": null,
+        "facebook": null,
+        "youtube": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000007",
+      "enabled": true,
+      "adType": "native",
+      "category": "automobile",
+      "priority": 94,
+      "advertiserId": "ADV-000007",
+      "advertiser": "Maruti Suzuki",
+      "content": {
+        "en": {
+          "title": "Automobile – Maruti Suzuki",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "வாகனங்கள் – Maruti Suzuki",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.marutisuzuki.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000008",
+      "enabled": true,
+      "adType": "banner",
+      "category": "restaurants",
+      "priority": 93,
+      "advertiserId": "ADV-000008",
+      "advertiser": "Domino's India",
+      "content": {
+        "en": {
+          "title": "Restaurants – Domino's India",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "உணவகங்கள் – Domino's India",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.dominos.co.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000009",
+      "enabled": true,
+      "adType": "native",
+      "category": "movies",
+      "priority": 92,
+      "advertiserId": "ADV-000009",
+      "advertiser": "BookMyShow",
+      "content": {
+        "en": {
+          "title": "Movies – BookMyShow",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "திரைப்படங்கள் – BookMyShow",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://in.bookmyshow.com",
+        "phone": "+912261445050",
+        "instagram": null,
+        "whatsapp": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000010",
+      "enabled": true,
+      "adType": "banner",
+      "category": "events",
+      "priority": 91,
+      "advertiserId": "ADV-000038",
+      "advertiser": "Pudukkottai District Administration",
+      "content": {
+        "en": {
+          "title": "Events – Pudukkottai District Administration",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "நிகழ்ச்சிகள் – Pudukkottai District Administration",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000011",
+      "enabled": true,
+      "adType": "native",
+      "category": "concerts",
+      "priority": 90,
+      "advertiserId": "ADV-000009",
+      "advertiser": "BookMyShow",
+      "content": {
+        "en": {
+          "title": "Concerts – BookMyShow",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "இசை நிகழ்ச்சிகள் – BookMyShow",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://in.bookmyshow.com",
+        "phone": "+912261445050",
+        "instagram": null,
+        "whatsapp": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000012",
+      "enabled": true,
+      "adType": "banner",
+      "category": "sports",
+      "priority": 89,
+      "advertiserId": "ADV-000010",
+      "advertiser": "Decathlon India",
+      "content": {
+        "en": {
+          "title": "Sports – Decathlon India",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "விளையாட்டு – Decathlon India",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.decathlon.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000013",
+      "enabled": true,
+      "adType": "native",
+      "category": "festivals",
+      "priority": 88,
+      "advertiserId": "ADV-000039",
+      "advertiser": "Pudukkottai Heritage Tourism",
+      "content": {
+        "en": {
+          "title": "Festivals – Pudukkottai Heritage Tourism",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "திருவிழாக்கள் – Pudukkottai Heritage Tourism",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/heritage-tourism/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000014",
+      "enabled": true,
+      "adType": "banner",
+      "category": "exhibitions",
+      "priority": 87,
+      "advertiserId": "ADV-000012",
+      "advertiser": "India Trade Promotion Organisation",
+      "content": {
+        "en": {
+          "title": "Exhibitions – India Trade Promotion Organisation",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "கண்காட்சிகள் – India Trade Promotion Organisation",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://indiatradefair.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000015",
+      "enabled": true,
+      "adType": "native",
+      "category": "temple_events",
+      "priority": 86,
+      "advertiserId": "ADV-000039",
+      "advertiser": "Pudukkottai Heritage Tourism",
+      "content": {
+        "en": {
+          "title": "Temple Events – Pudukkottai Heritage Tourism",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "கோவில் நிகழ்ச்சிகள் – Pudukkottai Heritage Tourism",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/heritage-tourism/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000016",
+      "enabled": false,
+      "adType": "banner",
+      "category": "political",
+      "priority": 85,
+      "advertiserId": "ADV-000014",
+      "advertiser": "Election Commission of India",
+      "content": {
+        "en": {
+          "title": "Political Meetings – Election Commission of India",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "அரசியல் கூட்டங்கள் – Election Commission of India",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://eci.gov.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000017",
+      "enabled": true,
+      "adType": "native",
+      "category": "real_estate",
+      "priority": 84,
+      "advertiserId": "ADV-000015",
+      "advertiser": "99acres",
+      "content": {
+        "en": {
+          "title": "Real Estate – 99acres",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "ரியல் எஸ்டேட் – 99acres",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.99acres.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000018",
+      "enabled": true,
+      "adType": "banner",
+      "category": "rental",
+      "priority": 83,
+      "advertiserId": "ADV-000016",
+      "advertiser": "NoBroker",
+      "content": {
+        "en": {
+          "title": "House Rental – NoBroker",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "வாடகை வீடுகள் – NoBroker",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.nobroker.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000019",
+      "enabled": true,
+      "adType": "native",
+      "category": "land_sale",
+      "priority": 82,
+      "advertiserId": "ADV-000017",
+      "advertiser": "Magicbricks",
+      "content": {
+        "en": {
+          "title": "Land Sale – Magicbricks",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "நில விற்பனை – Magicbricks",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.magicbricks.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000020",
+      "enabled": true,
+      "adType": "banner",
+      "category": "commercial",
+      "priority": 81,
+      "advertiserId": "ADV-000015",
+      "advertiser": "99acres",
+      "content": {
+        "en": {
+          "title": "Commercial Property – 99acres",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "வணிக சொத்துகள் – 99acres",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.99acres.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000021",
+      "enabled": true,
+      "adType": "native",
+      "category": "hostels",
+      "priority": 80,
+      "advertiserId": "ADV-000018",
+      "advertiser": "Zolo",
+      "content": {
+        "en": {
+          "title": "Hostels – Zolo",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "விடுதிகள் – Zolo",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://zolostays.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000022",
+      "enabled": true,
+      "adType": "banner",
+      "category": "hotels",
+      "priority": 79,
+      "advertiserId": "ADV-000019",
+      "advertiser": "MakeMyTrip",
+      "content": {
+        "en": {
+          "title": "Hotels – MakeMyTrip",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "ஹோட்டல்கள் – MakeMyTrip",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.makemytrip.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000023",
+      "enabled": true,
+      "adType": "native",
+      "category": "marriage_halls",
+      "priority": 78,
+      "advertiserId": "ADV-000020",
+      "advertiser": "WeddingWire India",
+      "content": {
+        "en": {
+          "title": "Marriage Halls – WeddingWire India",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "திருமண மண்டபங்கள் – WeddingWire India",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.weddingwire.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000024",
+      "enabled": true,
+      "adType": "banner",
+      "category": "construction",
+      "priority": 77,
+      "advertiserId": "ADV-000021",
+      "advertiser": "UltraTech Cement",
+      "content": {
+        "en": {
+          "title": "Construction – UltraTech Cement",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "கட்டுமானம் – UltraTech Cement",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.ultratechcement.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000025",
+      "enabled": true,
+      "adType": "native",
+      "category": "healthcare",
+      "priority": 76,
+      "advertiserId": "ADV-000040",
+      "advertiser": "Government Hospital Aranthangi",
+      "content": {
+        "en": {
+          "title": "Healthcare – Government Hospital Aranthangi",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "மருத்துவம் – Government Hospital Aranthangi",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/public-utility-category/hospitals/",
+        "phone": "+914371270544",
+        "instagram": null,
+        "whatsapp": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "location": {
+        "city": "Aranthangi",
+        "district": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "country": "India"
+      }
+    },
+    {
+      "id": "PDK-000026",
+      "enabled": true,
+      "adType": "banner",
+      "category": "education",
+      "priority": 75,
+      "advertiserId": "ADV-000023",
+      "advertiser": "SWAYAM",
+      "content": {
+        "en": {
+          "title": "Education – SWAYAM",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "கல்வி – SWAYAM",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://swayam.gov.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000027",
+      "enabled": true,
+      "adType": "native",
+      "category": "jobs",
+      "priority": 74,
+      "advertiserId": "ADV-000041",
+      "advertiser": "Pudukkottai District Recruitment",
+      "content": {
+        "en": {
+          "title": "Jobs – Pudukkottai District Recruitment",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "வேலைவாய்ப்புகள் – Pudukkottai District Recruitment",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/notice_category/recruitment/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000028",
+      "enabled": true,
+      "adType": "banner",
+      "category": "travel",
+      "priority": 73,
+      "advertiserId": "ADV-000039",
+      "advertiser": "Pudukkottai Heritage Tourism",
+      "content": {
+        "en": {
+          "title": "Travel – Pudukkottai Heritage Tourism",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "பயணம் – Pudukkottai Heritage Tourism",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/heritage-tourism/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000029",
+      "enabled": true,
+      "adType": "native",
+      "category": "agriculture",
+      "priority": 72,
+      "advertiserId": "ADV-000038",
+      "advertiser": "Pudukkottai District Administration",
+      "content": {
+        "en": {
+          "title": "Agriculture – Pudukkottai District Administration",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "விவசாயம் – Pudukkottai District Administration",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/whats-new/whats-new/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000030",
+      "enabled": true,
+      "adType": "banner",
+      "category": "beauty",
+      "priority": 71,
+      "advertiserId": "ADV-000027",
+      "advertiser": "Nykaa",
+      "content": {
+        "en": {
+          "title": "Beauty – Nykaa",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "அழகு – Nykaa",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.nykaa.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000031",
+      "enabled": true,
+      "adType": "native",
+      "category": "home_services",
+      "priority": 70,
+      "advertiserId": "ADV-000028",
+      "advertiser": "Urban Company",
+      "content": {
+        "en": {
+          "title": "Home Services – Urban Company",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "வீட்டு சேவைகள் – Urban Company",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.urbancompany.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000032",
+      "enabled": true,
+      "adType": "banner",
+      "category": "public_notices",
+      "priority": 69,
+      "advertiserId": "ADV-000038",
+      "advertiser": "Pudukkottai District Administration",
+      "content": {
+        "en": {
+          "title": "Public Notices – Pudukkottai District Administration",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "பொது அறிவிப்புகள் – Pudukkottai District Administration",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/notice_category/announcements/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000033",
+      "enabled": true,
+      "adType": "native",
+      "category": "blood_donation",
+      "priority": 68,
+      "advertiserId": "ADV-000030",
+      "advertiser": "e-RaktKosh",
+      "content": {
+        "en": {
+          "title": "Blood Donation – e-RaktKosh",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "இரத்த தானம் – e-RaktKosh",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://eraktkosh.mohfw.gov.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000034",
+      "enabled": true,
+      "adType": "banner",
+      "category": "community",
+      "priority": 67,
+      "advertiserId": "ADV-000038",
+      "advertiser": "Pudukkottai District Administration",
+      "content": {
+        "en": {
+          "title": "Community – Pudukkottai District Administration",
+          "description": "View public information and check current availability."
+        },
+        "ta": {
+          "title": "சமூக நிகழ்வுகள் – Pudukkottai District Administration",
+          "description": "தற்போதைய தகவல்களை இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://pudukkottai.nic.in/",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000035",
+      "enabled": true,
+      "adType": "native",
+      "category": "business_services",
+      "priority": 66,
+      "advertiserId": "ADV-000032",
+      "advertiser": "IndiaMART",
+      "content": {
+        "en": {
+          "title": "Business Services – IndiaMART",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "வணிக சேவைகள் – IndiaMART",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.indiamart.com",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-000036",
+      "enabled": true,
+      "adType": "banner",
+      "category": "other",
+      "priority": 65,
+      "advertiserId": "ADV-000033",
+      "advertiser": "India Post",
+      "content": {
+        "en": {
+          "title": "Others – India Post",
+          "description": "Browse the service for Pudukkottai availability; local listings are not confirmed."
+        },
+        "ta": {
+          "title": "மற்றவை – India Post",
+          "description": "புதுக்கோட்டையில் சேவை கிடைக்கிறதா என இணையதளத்தில் பார்க்கவும்."
+        }
+      },
+      "contact": {
+        "website": "https://www.indiapost.gov.in",
+        "instagram": null,
+        "whatsapp": null,
+        "phone": null,
+        "facebook": null,
+        "youtube": null,
+        "email": null
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-DEMO-EVENT-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "events",
+      "priority": 109,
+      "advertiserId": "ADV-DEMO-001",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Cultural festival",
+          "description": "Fictional schedule for app testing only. Not a real event."
+        },
+        "ta": {
+          "title": "மாதிரி – கலாச்சார விழா",
+          "description": "செயலி சோதனைக்கான மாதிரி நேரம். உண்மையான நிகழ்ச்சி அல்ல."
+        }
+      },
+      "contact": {},
+      "event": {
+        "date": "2026-12-25",
+        "day": "Friday",
+        "startTime": "6PM",
+        "endTime": "10PM",
+        "zone": "IST"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-25",
+      "pricing": {
+        "amount": 150,
+        "currency": "INR",
+        "unit": "ticket"
+      }
+    },
+    {
+      "id": "PDK-DEMO-EVENT-002",
+      "enabled": true,
+      "adType": "native",
+      "category": "concerts",
+      "priority": 108,
+      "advertiserId": "ADV-DEMO-001",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Music concert",
+          "description": "Fictional schedule for app testing only. Not a real event."
+        },
+        "ta": {
+          "title": "மாதிரி – இசை நிகழ்ச்சி",
+          "description": "செயலி சோதனைக்கான மாதிரி நேரம். உண்மையான நிகழ்ச்சி அல்ல."
+        }
+      },
+      "contact": {},
+      "event": {
+        "date": "2026-12-26",
+        "day": "Saturday",
+        "startTime": "5PM",
+        "endTime": "8PM",
+        "zone": "IST"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-26"
+    },
+    {
+      "id": "PDK-DEMO-EVENT-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "sports",
+      "priority": 107,
+      "advertiserId": "ADV-DEMO-001",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Sports meet",
+          "description": "Fictional schedule for app testing only. Not a real event."
+        },
+        "ta": {
+          "title": "மாதிரி – விளையாட்டுப் போட்டி",
+          "description": "செயலி சோதனைக்கான மாதிரி நேரம். உண்மையான நிகழ்ச்சி அல்ல."
+        }
+      },
+      "contact": {},
+      "event": {
+        "date": "2026-12-27",
+        "day": "Sunday",
+        "startTime": "9AM",
+        "endTime": "12PM",
+        "zone": "IST"
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-27"
+    },
+    {
+      "id": "PDK-DEMO-EVENT-004",
+      "enabled": true,
+      "adType": "native",
+      "category": "blood_donation",
+      "priority": 106,
+      "advertiserId": "ADV-DEMO-001",
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Blood donation camp",
+          "description": "Fictional schedule for app testing only. Not a real event."
+        },
+        "ta": {
+          "title": "மாதிரி – இரத்த தான முகாம்",
+          "description": "செயலி சோதனைக்கான மாதிரி நேரம். உண்மையான நிகழ்ச்சி அல்ல."
+        }
+      },
+      "contact": {},
+      "event": {
+        "date": "2026-12-28",
+        "day": "Monday",
+        "startTime": "9AM",
+        "endTime": "1PM",
+        "zone": "IST",
+        "freeEntry": true
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-28"
+    },
+    {
+      "id": "PDK-DEMO-PRICE-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "shopping",
+      "priority": 189,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Festival shopping",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – திருவிழா சலுகை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1499,
+        "originalPrice": 1999,
+        "currency": "INR",
+        "discountPercent": 25
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-002",
+      "enabled": true,
+      "adType": "native",
+      "category": "rental",
+      "priority": 188,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – 2 BHK house for rent",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – 2 BHK வாடகை வீடு",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 8500,
+        "currency": "INR",
+        "unit": "month",
+        "advance": 50000,
+        "negotiable": true
+      },
+      "property": {
+        "propertyType": "house",
+        "bedrooms": 2,
+        "bathrooms": 2,
+        "areaSqFt": 1200,
+        "furnishing": "semi_furnished"
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "real_estate",
+      "priority": 187,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Apartment for sale",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – அடுக்குமாடி வீடு விற்பனை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 4500000,
+        "currency": "INR",
+        "negotiable": true
+      },
+      "property": {
+        "propertyType": "apartment",
+        "bedrooms": 3,
+        "areaSqFt": 1500
+      }
+    },
+    {
+      "id": "PDK-DEMO-PRICE-004",
+      "enabled": true,
+      "adType": "native",
+      "category": "land_sale",
+      "priority": 186,
+      "advertiser": "VocaMinder UI Demo",
+      "content": {
+        "en": {
+          "title": "DEMO – Residential land",
+          "description": "Fictional pricing for app testing only. Not a real offer."
+        },
+        "ta": {
+          "title": "மாதிரி – வீட்டு மனை",
+          "description": "செயலி சோதனைக்கான மாதிரி விலை. உண்மையான சலுகை அல்ல."
+        }
+      },
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "pricing": {
+        "amount": 1200000,
+        "currency": "INR"
+      },
+      "property": {
+        "propertyType": "land",
+        "areaSqFt": 2400
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "restaurants",
+      "priority": 149,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Restaurant",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – உணவகம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Dine-in · Takeaway",
+        "ta": "உணவக சேவை · பார்சல்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Daily",
+        "localDays": "தினமும்",
+        "openTime": "11AM",
+        "closeTime": "10PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-002",
+      "enabled": true,
+      "adType": "native",
+      "category": "healthcare",
+      "priority": 148,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Clinic",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – மருத்துவமனை",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Consultation by appointment",
+        "ta": "முன்பதிவு மூலம் ஆலோசனை"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Mon–Sat",
+        "localDays": "திங்கள்–சனி",
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "education",
+      "priority": 147,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Training centre",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – பயிற்சி மையம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Weekend classes available",
+        "ta": "வார இறுதி வகுப்புகள்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Mon–Fri",
+        "localDays": "திங்கள்–வெள்ளி",
+        "openTime": "10AM",
+        "closeTime": "5PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-004",
+      "enabled": true,
+      "adType": "native",
+      "category": "jobs",
+      "priority": 146,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Job listing",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – வேலைவாய்ப்பு",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Full-time · Apply by Jan 20, 2027",
+        "ta": "முழுநேரம் · ஜனவரி 20, 2027 வரை விண்ணப்பிக்கலாம்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-DEMO-HOURS-005",
+      "enabled": true,
+      "adType": "native",
+      "category": "beauty",
+      "priority": 145,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Salon",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – அழகு நிலையம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Appointment recommended",
+        "ta": "முன்பதிவு பரிந்துரைக்கப்படுகிறது"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Tue–Sun",
+        "localDays": "செவ்வாய்–ஞாயிறு",
+        "openTime": "10AM",
+        "closeTime": "8PM",
+        "zone": "IST"
+      }
+    }
+  ]
+}

@@ -1403,6 +1403,159 @@
         "propertyType": "land",
         "areaSqFt": 2400
       }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-001",
+      "enabled": true,
+      "adType": "native",
+      "category": "restaurants",
+      "priority": 149,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Restaurant",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – உணவகம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Dine-in · Takeaway",
+        "ta": "உணவக சேவை · பார்சல்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Daily",
+        "localDays": "தினமும்",
+        "openTime": "11AM",
+        "closeTime": "10PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-002",
+      "enabled": true,
+      "adType": "native",
+      "category": "healthcare",
+      "priority": 148,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Clinic",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – மருத்துவமனை",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Consultation by appointment",
+        "ta": "முன்பதிவு மூலம் ஆலோசனை"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Mon–Sat",
+        "localDays": "திங்கள்–சனி",
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-003",
+      "enabled": true,
+      "adType": "native",
+      "category": "education",
+      "priority": 147,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Training centre",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – பயிற்சி மையம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Weekend classes available",
+        "ta": "வார இறுதி வகுப்புகள்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Mon–Fri",
+        "localDays": "திங்கள்–வெள்ளி",
+        "openTime": "10AM",
+        "closeTime": "5PM",
+        "zone": "IST"
+      }
+    },
+    {
+      "id": "PDK-DEMO-HOURS-004",
+      "enabled": true,
+      "adType": "native",
+      "category": "jobs",
+      "priority": 146,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Job listing",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – வேலைவாய்ப்பு",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Full-time · Apply by Jan 20, 2027",
+        "ta": "முழுநேரம் · ஜனவரி 20, 2027 வரை விண்ணப்பிக்கலாம்"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31"
+    },
+    {
+      "id": "PDK-DEMO-HOURS-005",
+      "enabled": true,
+      "adType": "native",
+      "category": "beauty",
+      "priority": 145,
+      "advertiser": "VocaMinder Demo",
+      "advertiserId": "ADV-DEMO",
+      "content": {
+        "en": {
+          "title": "DEMO – Salon",
+          "description": "Fictional example for app testing only."
+        },
+        "ta": {
+          "title": "மாதிரி – அழகு நிலையம்",
+          "description": "செயலி சோதனைக்கான கற்பனை மாதிரி."
+        }
+      },
+      "categoryDetails": {
+        "en": "Appointment recommended",
+        "ta": "முன்பதிவு பரிந்துரைக்கப்படுகிறது"
+      },
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-31",
+      "businessHours": {
+        "days": "Tue–Sun",
+        "localDays": "செவ்வாய்–ஞாயிறு",
+        "openTime": "10AM",
+        "closeTime": "8PM",
+        "zone": "IST"
+      }
     }
   ]
 }
