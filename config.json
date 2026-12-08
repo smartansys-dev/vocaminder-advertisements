@@ -4,7 +4,7 @@
   "refreshIntervalMinutes": 1,
   "rotationIntervalSeconds": 5,
   "cacheExpiryHours": 24,
-  "districtAdsEnabled": true,
+  "districtAdsEnabled": false,
   "generalAdsEnabled": true,
   "locationPriority": [
     "district",
