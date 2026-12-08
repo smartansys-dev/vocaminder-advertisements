@@ -4,7 +4,7 @@
   "advertisements": [
     {
       "id": "PDK-DEMO-CONTACT-001",
-      "enabled": true,
+      "enabled": false,
       "adType": "native",
       "category": "events",
       "priority": 999,
