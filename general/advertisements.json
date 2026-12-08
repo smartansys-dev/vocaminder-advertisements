@@ -24,7 +24,11 @@
         "website": "https://www.amazon.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Shopping and product information",
+        "ta": "பொருட்கள் மற்றும் விற்பனை தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000002",
@@ -48,7 +52,11 @@
         "website": "https://www.bigbasket.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Grocery listings",
+        "ta": "மளிகைப் பொருட்கள் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000003",
@@ -72,7 +80,11 @@
         "website": "https://www.tanishq.co.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Jewellery collections",
+        "ta": "நகை வகைகள்"
+      }
     },
     {
       "id": "GEN-000004",
@@ -96,7 +108,11 @@
         "website": "https://www.myntra.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Fashion collections",
+        "ta": "ஆடை வகைகள்"
+      }
     },
     {
       "id": "GEN-000005",
@@ -120,7 +136,11 @@
         "website": "https://www.croma.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Electronics listings",
+        "ta": "மின்னணுப் பொருட்கள் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000006",
@@ -144,7 +164,11 @@
         "website": "https://www.ikea.com/in/en/"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Furniture and home products",
+        "ta": "மரச்சாமான்கள் மற்றும் வீட்டுப் பொருட்கள்"
+      }
     },
     {
       "id": "GEN-000007",
@@ -168,7 +192,11 @@
         "website": "https://www.marutisuzuki.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Vehicle information",
+        "ta": "வாகனத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000008",
@@ -192,7 +220,11 @@
         "website": "https://www.dominos.co.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Menu and ordering information",
+        "ta": "உணவுப் பட்டியல் மற்றும் ஆர்டர் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000009",
@@ -216,7 +248,11 @@
         "website": "https://in.bookmyshow.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Movie listings",
+        "ta": "திரைப்படப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000010",
@@ -240,7 +276,11 @@
         "website": "https://in.bookmyshow.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Event listings",
+        "ta": "நிகழ்ச்சிப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000011",
@@ -264,7 +304,11 @@
         "website": "https://in.bookmyshow.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Concert listings",
+        "ta": "இசை நிகழ்ச்சிப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000012",
@@ -288,7 +332,11 @@
         "website": "https://www.decathlon.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Sports product information",
+        "ta": "விளையாட்டுப் பொருட்கள் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000013",
@@ -312,7 +360,11 @@
         "website": "https://tamilnadutourism.tn.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Festival and tourism information",
+        "ta": "விழா மற்றும் சுற்றுலா தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000014",
@@ -336,7 +388,11 @@
         "website": "https://indiatradefair.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Exhibition information",
+        "ta": "கண்காட்சித் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000015",
@@ -360,7 +416,11 @@
         "website": "https://hrce.tn.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Temple information",
+        "ta": "கோயில் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000016",
@@ -384,7 +444,11 @@
         "website": "https://eci.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Election information",
+        "ta": "தேர்தல் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000017",
@@ -408,7 +472,11 @@
         "website": "https://www.99acres.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Property listings",
+        "ta": "சொத்து பட்டியல்"
+      }
     },
     {
       "id": "GEN-000018",
@@ -432,7 +500,11 @@
         "website": "https://www.nobroker.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Rental listings",
+        "ta": "வாடகை பட்டியல்"
+      }
     },
     {
       "id": "GEN-000019",
@@ -456,7 +528,11 @@
         "website": "https://www.magicbricks.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Land listings",
+        "ta": "நிலப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000020",
@@ -480,7 +556,11 @@
         "website": "https://www.99acres.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Commercial property listings",
+        "ta": "வணிகச் சொத்து பட்டியல்"
+      }
     },
     {
       "id": "GEN-000021",
@@ -504,7 +584,11 @@
         "website": "https://zolostays.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Accommodation information",
+        "ta": "தங்குமிடத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000022",
@@ -528,7 +612,11 @@
         "website": "https://www.makemytrip.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Hotel listings",
+        "ta": "விடுதிப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000023",
@@ -552,7 +640,11 @@
         "website": "https://www.weddingwire.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Wedding venue information",
+        "ta": "திருமண மண்டபத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000024",
@@ -576,7 +668,11 @@
         "website": "https://www.ultratechcement.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Construction product information",
+        "ta": "கட்டுமானப் பொருட்கள் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000025",
@@ -600,7 +696,11 @@
         "website": "https://www.apollohospitals.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Healthcare information",
+        "ta": "மருத்துவத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000026",
@@ -624,7 +724,11 @@
         "website": "https://swayam.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Course information",
+        "ta": "பாடநெறித் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000027",
@@ -648,7 +752,11 @@
         "website": "https://www.naukri.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Job listings",
+        "ta": "வேலைவாய்ப்புப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000028",
@@ -672,7 +780,11 @@
         "website": "https://irctc.co.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Travel information",
+        "ta": "பயணத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000029",
@@ -696,7 +808,11 @@
         "website": "https://www.mahindratractor.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Agricultural equipment information",
+        "ta": "விவசாய உபகரணத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000030",
@@ -720,7 +836,11 @@
         "website": "https://www.nykaa.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Beauty product information",
+        "ta": "அழகுப் பொருட்கள் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000031",
@@ -744,7 +864,11 @@
         "website": "https://www.urbancompany.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Home service information",
+        "ta": "வீட்டுச் சேவை தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000032",
@@ -768,7 +892,11 @@
         "website": "https://www.india.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Public information",
+        "ta": "பொதுத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000033",
@@ -792,7 +920,11 @@
         "website": "https://eraktkosh.mohfw.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Blood donation information",
+        "ta": "இரத்த தானத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000034",
@@ -816,7 +948,11 @@
         "website": "https://www.mygov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Community information",
+        "ta": "சமூகத் தகவல்கள்"
+      }
     },
     {
       "id": "GEN-000035",
@@ -840,7 +976,11 @@
         "website": "https://www.indiamart.com"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Business listings",
+        "ta": "வணிகப் பட்டியல்"
+      }
     },
     {
       "id": "GEN-000036",
@@ -864,7 +1004,11 @@
         "website": "https://www.indiapost.gov.in"
       },
       "startDate": "2026-12-07",
-      "endDate": "2027-01-31"
+      "endDate": "2027-01-31",
+      "categoryDetails": {
+        "en": "Postal service information",
+        "ta": "அஞ்சல் சேவை தகவல்கள்"
+      }
     }
   ]
 }

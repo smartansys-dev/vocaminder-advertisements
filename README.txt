@@ -1,7 +1,1 @@
-Development reference listings, not authorized advertisements. Do not publish commercially without review. General URLs are candidate organization links, not individually live-verified. District: 13 records use municipal/district sources; remaining 23 are national service references, not verified local listings. Political category disabled; no actual meeting advertised. Campaign dates are development display windows, not offer dates. No invented pricing or event dates. Sources: https://www.tnurbantree.tn.gov.in/pudukottai/shopping-center/
-https://pudukkottai.nic.in/
-https://pudukkottai.nic.in/public-utility-category/hospitals/
-https://pudukkottai.nic.in/notice_category/recruitment/
-https://pudukkottai.nic.in/heritage-tourism/
-https://pudukkottai.nic.in/notice_category/announcements/
-https://pudukkottai.nic.in/whats-new/whats-new/
+F6 dataset baseline. General source: previously delivered reference archive, not live GitHub. District source: F5 business hours JSON. Added bilingual category information labels only; no newly verified commercial claims. Development includes fictional demos. Disabled variant disables every record pending verification. Do not deploy disabled variant for UI testing. Campaign dates unchanged. No Android changes.
