@@ -1700,6 +1700,30 @@
         "closeTime": "8PM",
         "zone": "IST"
       }
+    },
+    {
+      "id": "QA-STAGING-ONLY-000001",
+      "advertiserId": "ADV-QA-STAGING",
+      "enabled": false,
+      "adType": "native",
+      "priority": 0,
+      "advertiser": "VocaMinder QA",
+      "category": "shopping",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-11",
+      "content": {
+        "en": {
+          "title": "STAGING TEST — DO NOT MERGE",
+          "description": "Disabled synthetic test record. Not a real offer."
+        },
+        "ta": {
+          "title": "சோதனை விளம்பரம்",
+          "description": "சோதனைக்கு மட்டும். உண்மையான சலுகை அல்ல."
+        }
+      },
+      "verification": {
+        "isVerified": false
+      }
     }
   ]
 }
