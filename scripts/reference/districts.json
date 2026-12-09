@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "stateId": "tamil-nadu",
+  "districts": [
+    {
+      "id": "ariyalur",
+      "name": "Ariyalur",
+      "localName": "அரியலூர்"
+    },
+    {
+      "id": "chengalpattu",
+      "name": "Chengalpattu",
+      "localName": "செங்கல்பட்டு"
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "localName": "சென்னை"
+    },
+    {
+      "id": "coimbatore",
+      "name": "Coimbatore",
+      "localName": "கோயம்புத்தூர்"
+    },
+    {
+      "id": "cuddalore",
+      "name": "Cuddalore",
+      "localName": "கடலூர்"
+    },
+    {
+      "id": "dharmapuri",
+      "name": "Dharmapuri",
+      "localName": "தருமபுரி"
+    },
+    {
+      "id": "dindigul",
+      "name": "Dindigul",
+      "localName": "திண்டுக்கல்"
+    },
+    {
+      "id": "erode",
+      "name": "Erode",
+      "localName": "ஈரோடு"
+    },
+    {
+      "id": "kallakurichi",
+      "name": "Kallakurichi",
+      "localName": "கள்ளக்குறிச்சி"
+    },
+    {
+      "id": "kanchipuram",
+      "name": "Kanchipuram",
+      "localName": "காஞ்சிபுரம்"
+    },
+    {
+      "id": "kanyakumari",
+      "name": "Kanyakumari",
+      "localName": "கன்னியாகுமரி"
+    },
+    {
+      "id": "karur",
+      "name": "Karur",
+      "localName": "கரூர்"
+    },
+    {
+      "id": "krishnagiri",
+      "name": "Krishnagiri",
+      "localName": "கிருஷ்ணகிரி"
+    },
+    {
+      "id": "madurai",
+      "name": "Madurai",
+      "localName": "மதுரை"
+    },
+    {
+      "id": "mayiladuthurai",
+      "name": "Mayiladuthurai",
+      "localName": "மயிலாடுதுறை"
+    },
+    {
+      "id": "nagapattinam",
+      "name": "Nagapattinam",
+      "localName": "நாகப்பட்டினம்"
+    },
+    {
+      "id": "namakkal",
+      "name": "Namakkal",
+      "localName": "நாமக்கல்"
+    },
+    {
+      "id": "nilgiris",
+      "name": "Nilgiris",
+      "localName": "நீலகிரி"
+    },
+    {
+      "id": "perambalur",
+      "name": "Perambalur",
+      "localName": "பெரம்பலூர்"
+    },
+    {
+      "id": "pudukkottai",
+      "name": "Pudukkottai",
+      "localName": "புதுக்கோட்டை"
+    },
+    {
+      "id": "ramanathapuram",
+      "name": "Ramanathapuram",
+      "localName": "இராமநாதபுரம்"
+    },
+    {
+      "id": "ranipet",
+      "name": "Ranipet",
+      "localName": "இராணிப்பேட்டை"
+    },
+    {
+      "id": "salem",
+      "name": "Salem",
+      "localName": "சேலம்"
+    },
+    {
+      "id": "sivaganga",
+      "name": "Sivaganga",
+      "localName": "சிவகங்கை"
+    },
+    {
+      "id": "tenkasi",
+      "name": "Tenkasi",
+      "localName": "தென்காசி"
+    },
+    {
+      "id": "thanjavur",
+      "name": "Thanjavur",
+      "localName": "தஞ்சாவூர்"
+    },
+    {
+      "id": "theni",
+      "name": "Theni",
+      "localName": "தேனி"
+    },
+    {
+      "id": "thoothukudi",
+      "name": "Thoothukudi",
+      "localName": "தூத்துக்குடி"
+    },
+    {
+      "id": "tiruchirappalli",
+      "name": "Tiruchirappalli",
+      "localName": "திருச்சிராப்பள்ளி"
+    },
+    {
+      "id": "tirunelveli",
+      "name": "Tirunelveli",
+      "localName": "திருநெல்வேலி"
+    },
+    {
+      "id": "tirupathur",
+      "name": "Tirupathur",
+      "localName": "திருப்பத்தூர்"
+    },
+    {
+      "id": "tiruppur",
+      "name": "Tiruppur",
+      "localName": "திருப்பூர்"
+    },
+    {
+      "id": "tiruvallur",
+      "name": "Tiruvallur",
+      "localName": "திருவள்ளூர்"
+    },
+    {
+      "id": "tiruvarur",
+      "name": "Tiruvarur",
+      "localName": "திருவாரூர்"
+    },
+    {
+      "id": "tiruvannamalai",
+      "name": "Tiruvannamalai",
+      "localName": "திருவண்ணாமலை"
+    },
+    {
+      "id": "vellore",
+      "name": "Vellore",
+      "localName": "வேலூர்"
+    },
+    {
+      "id": "viluppuram",
+      "name": "Viluppuram",
+      "localName": "விழுப்புரம்"
+    },
+    {
+      "id": "virudhunagar",
+      "name": "Virudhunagar",
+      "localName": "விருதுநகர்"
+    }
+  ]
+}
