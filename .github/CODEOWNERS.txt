@@ -1,0 +1,17 @@
+# VocaMinder public advertisement repository
+# Repository administrator and code owner
+
+* @smartansys-dev
+
+# Protect GitHub configuration and workflows
+/.github/ @smartansys-dev
+
+# Protect validation scripts and reference data
+/scripts/ @smartansys-dev
+
+# Protect advertisement configuration
+/config.json @smartansys-dev
+/categories.json @smartansys-dev
+
+# Protect code ownership configuration
+/.github/CODEOWNERS @smartansys-dev
