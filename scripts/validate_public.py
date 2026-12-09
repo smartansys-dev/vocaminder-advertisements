@@ -17,7 +17,8 @@ def read(p):
     require(p.is_file() and not p.is_symlink(),'Missing or unsafe file: '+p.name)
     return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique,parse_constant=lambda _: (_ for _ in ()).throw(ValueError('Invalid number')))
 def keys(d,allowed):
-    require(type(d) is dict and set(d)<=set(allowed),'Unexpected public fields')
+    require(type(d) is dict,'Expected JSON object')
+    require(set(d)<=set(allowed),'Unexpected public fields: '+', '.join(sorted(set(d)-set(allowed))))
 def scalar(d):
     require(all(type(v) in (str,int,float,bool) and (type(v) is not float or math.isfinite(v)) for v in d.values()),'Invalid scalar')
 def text(v): return isinstance(v,str) and bool(v.strip())
@@ -25,7 +26,8 @@ def day(v):
     require(isinstance(v,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',v),'Invalid date'); return date.fromisoformat(v)
 def ad(a,cats):
     keys(a,FIELDS+list(NESTED)+['content']); scalar({k:v for k,v in a.items() if k in FIELDS})
-    require(re.fullmatch(r'[A-Za-z0-9_-]{1,128}',a['id']) and not a['id'].upper().startswith('QA-'),'QA or invalid advertisement ID')
+    require(isinstance(a['id'],str) and re.fullmatch(r'[A-Za-z0-9_-]{1,128}',a['id']),'Invalid advertisement ID')
+    require(not a['id'].upper().startswith('QA-'),'QA advertisement prohibited')
     require(a['enabled'] is True and a['category'] in cats,'Disabled ad or category')
     require(a['adType'] in ('native','banner') and type(a['priority']) is int and a['priority']>=0,'Invalid type/priority')
     require(text(a['advertiser']) and text(a['advertiserId']),'Missing advertiser')
@@ -50,7 +52,12 @@ def validate(base,head,changed):
     districts=read(Path(__file__).parent/'reference/districts.json')['districts']; scopes=['general']+['india/tamil-nadu/'+d['id'] for d in districts]
     cats={c['id'] for c in read(base/'categories.json')['categories'] if c['enabled'] is True}
     allowed={s+'/'+f for s in scopes for f in ['advertisements.json','index.json']+['categories/'+c+'.json' for c in cats]}
-    require(bool(changed) and set(changed)<=allowed,'Unauthorized file changes')
+    require(bool(changed) and set(changed)<=allowed,'Unauthorized file changes: '+', '.join(sorted(set(changed)-allowed)))
+    errors=[]
+    def report(scope, exc, record=None):
+        ident=record.get('id','<missing>') if isinstance(record,dict) else '<unknown>'
+        reason=f'Missing mandatory field: {exc.args[0]}' if isinstance(exc,KeyError) else str(exc)
+        errors.append(f'{scope} | advertisement {ident}: {reason}' if record is not None else f'{scope}: {reason}')
     old=set(); new=set(); total=0
     for s in scopes:
         p=base/s/'advertisements.json'
@@ -58,21 +65,35 @@ def validate(base,head,changed):
             for a in feed(p): old.add((s,a['id']))
         p=head/s/'advertisements.json'
         if not p.exists(): continue
-        rows=feed(p); groups={}
+        try:
+            rows=feed(p)
+        except (ValueError,KeyError,TypeError,OSError) as e:
+            report(s,e); continue
+        groups={}
         for a in rows:
-            ad(a,cats); require(a['id'] not in new,'Duplicate advertisement ID'); new.add(a['id']); total+=1; groups.setdefault(a['category'],[]).append(a)
-        idx=read(head/s/'index.json'); keys(idx,['schemaVersion','enabled','updatedAt','categories']); require(idx['schemaVersion']==1 and type(idx['enabled']) is bool and datetime.fromisoformat(idx['updatedAt']).tzinfo is not None,'Invalid index')
-        require(idx['enabled']==read(p)['enabled'],'Index enabled mismatch')
-        expected=[{'id':c,'file':'categories/'+c+'.json','count':len(v)} for c,v in sorted(groups.items())]; require(idx['categories']==expected,'Index mismatch')
-        actual={f.name for f in (head/s/'categories').glob('*.json')}; require(actual=={c+'.json' for c in groups},'Category files mismatch')
-        for c,rows in groups.items():
-            expected=[]
-            for a in rows:
-                b=dict(a)
-                for k in ('image','logo'):
-                    if k in b and '://' not in b[k]: b[k]=PREFIX+s+'/'+b[k]
-                expected.append(b)
-            require(feed(head/s/'categories'/f'{c}.json',c)==expected,'Category feed content mismatch')
+            try:
+                ad(a,cats); require(a['id'] not in new,'Duplicate advertisement ID'); new.add(a['id']); total+=1; groups.setdefault(a['category'],[]).append(a)
+            except (ValueError,KeyError,TypeError,OSError) as e:
+                report(s,e,a)
+        if sum(map(len,groups.values())) != len(rows):
+            continue  # avoid misleading derived-feed errors for invalid records
+        try:
+            idx=read(head/s/'index.json'); keys(idx,['schemaVersion','enabled','updatedAt','categories']); require(idx['schemaVersion']==1 and type(idx['enabled']) is bool and datetime.fromisoformat(idx['updatedAt']).tzinfo is not None,'Invalid index')
+            require(idx['enabled']==read(p)['enabled'],'Index enabled mismatch')
+            expected=[{'id':c,'file':'categories/'+c+'.json','count':len(v)} for c,v in sorted(groups.items())]; require(idx['categories']==expected,'Index mismatch')
+            actual={f.name for f in (head/s/'categories').glob('*.json')}; require(actual=={c+'.json' for c in groups},'Category files mismatch')
+            for c,rows in groups.items():
+                expected=[]
+                for a in rows:
+                    b=dict(a)
+                    for k in ('image','logo'):
+                        if k in b and '://' not in b[k]: b[k]=PREFIX+s+'/'+b[k]
+                    expected.append(b)
+                require(feed(head/s/'categories'/f'{c}.json',c)==expected,'Category feed content mismatch')
+        except (ValueError,KeyError,TypeError,OSError) as e:
+            report(s,e)
+    if errors:
+        raise ValueError(f'{len(errors)} validation error(s):\n'+'\n'.join(errors[:100])+(f'\n... {len(errors)-100} more' if len(errors)>100 else ''))
     require(total>0,'Empty publication'); require(all((head/s/'advertisements.json').exists() and any(a['id']==i for a in feed(head/s/'advertisements.json')) for s,i in old),'Advertisement removal blocked')
     print(f'Public validation passed: {total} records')
 if __name__=='__main__':
