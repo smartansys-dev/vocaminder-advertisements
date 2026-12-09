@@ -30,4 +30,4 @@ jobs:
           fi
           git merge-base --is-ancestor "$BASE_SHA" "$HEAD_SHA" || { echo "Publication branch must be up to date with main"; exit 1; }
           git worktree add --detach "$RUNNER_TEMP/proposed" "$HEAD_SHA"
-          python3 scripts/validate_public.py "$PWD" "$RUNNER_TEMP/proposed" "$HEAD_SHA"
+          python3 scripts/route_public_pr.py "$PWD" "$RUNNER_TEMP/proposed" "$HEAD_SHA"
