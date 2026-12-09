@@ -1,6 +1,6 @@
 name: Public publication safety
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
 permissions:
@@ -14,16 +14,20 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
+          fetch-depth: 0
       - name: Validate proposed data using trusted base code
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$BASE_SHA"
           git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
           test "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA"
           if git ls-tree -r "$HEAD_SHA" | grep -E '^(120000|160000) '; then
             echo 'Symlinks and submodules are not allowed'; exit 1
           fi
+          git merge-base --is-ancestor "$BASE_SHA" "$HEAD_SHA" || { echo "Publication branch must be up to date with main"; exit 1; }
           git worktree add --detach "$RUNNER_TEMP/proposed" "$HEAD_SHA"
           python3 scripts/validate_public.py "$PWD" "$RUNNER_TEMP/proposed" "$HEAD_SHA"
