@@ -19,3 +19,4 @@ class RoutingTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); (root/'categories.json').write_text('{"categories":[]}')
             self.assertRaisesRegex(ValueError,'Empty publication',route,root,root,['general/index.json'])
+"`n# Required status check verification"
