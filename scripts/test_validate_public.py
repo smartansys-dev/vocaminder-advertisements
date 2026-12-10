@@ -34,6 +34,12 @@ class PublicValidationTest(unittest.TestCase):
     def test_unauthorized(self): self.assertRaisesRegex(ValueError,'workflow.yml',validate,self.base,self.head,['workflow.yml'])
     def test_removal(self):
         self.feeds([self.ad]); self.write(self.base/'general/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,id='OLD')])); self.assertRaisesRegex(ValueError,'Advertisement removal blocked',self.run_gate)
+    def test_expired_removal(self):
+        old=dict(self.ad,endDate='2026-12-09')
+        self.write(self.base/'general/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[old]))
+        self.feeds([]); (self.head/'general/categories/shopping.json').unlink()
+        self.write(self.head/'general/index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-12-10T00:00:00+05:30',categories=[]))
+        self.run_gate()
     def test_inactive(self):
         self.ad['endDate']='2026-12-09'; self.feeds([self.ad]); self.assertRaisesRegex(ValueError,'Inactive campaign',self.run_gate)
     def test_completed_event(self):
