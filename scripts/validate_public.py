@@ -179,7 +179,12 @@ def validate(base,head,changed,now=None):
     if total==0 and legacy_snapshot(old_rows):
         require(all((head/s/'advertisements.json').exists() for s,_ in old),'Legacy combined feed missing')
         print('Pinned legacy withdrawal: manual review required'); return
-    require(total>0,'Empty publication'); require(all((head/s/'advertisements.json').exists() and any(a['id']==i for a in feed(head/s/'advertisements.json')) for s,i in old),'Advertisement removal blocked')
+    from expiry import expired
+    now=now or datetime.now(IST)
+    removed=[(s,a) for s,a in old_rows if not any(b['id']==a['id'] for b in feed(head/s/'advertisements.json'))]
+    require(all(expired(a,now) for s,a in removed),'Advertisement removal blocked: active record')
+    require(total>0 or bool(removed),'Empty publication')
+    require(not any(a['id'] in new for s,a in removed),'Scope move blocked')
     print(f'Public validation passed: {total} records')
 if __name__=='__main__':
     base,head=map(Path,sys.argv[1:3]); changed=subprocess.check_output(['git','diff','--name-only','-z','HEAD',sys.argv[3]],cwd=base).decode().split('\0')[:-1]
