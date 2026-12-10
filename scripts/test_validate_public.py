@@ -1,6 +1,7 @@
 import copy, json, tempfile, unittest
 from pathlib import Path
-from validate_public import validate
+from validate_public import validate, ad
+from datetime import datetime
 
 class PublicValidationTest(unittest.TestCase):
     def setUp(self):
@@ -15,7 +16,7 @@ class PublicValidationTest(unittest.TestCase):
         self.write(self.head/'general/advertisements.json',f)
         self.write(self.head/'general/categories/shopping.json',dict(f,categoryId='shopping'))
         self.write(self.head/'general/index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-01-01T00:00:00+00:00',categories=[dict(id='shopping',file='categories/shopping.json',count=len(rows))]))
-    def run_gate(self): validate(self.base,self.head,['general/advertisements.json'])
+    def run_gate(self): validate(self.base,self.head,['general/advertisements.json'],now=datetime.fromisoformat('2026-12-10T12:00:00+05:30'))
     def test_valid(self): self.feeds([self.ad]); self.run_gate()
     def test_missing_and_qa(self):
         a=copy.deepcopy(self.ad); del a['verification']; b=dict(self.ad,id='QA-1'); self.feeds([a,b])
@@ -33,4 +34,14 @@ class PublicValidationTest(unittest.TestCase):
     def test_unauthorized(self): self.assertRaisesRegex(ValueError,'workflow.yml',validate,self.base,self.head,['workflow.yml'])
     def test_removal(self):
         self.feeds([self.ad]); self.write(self.base/'general/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,id='OLD')])); self.assertRaisesRegex(ValueError,'Advertisement removal blocked',self.run_gate)
+    def test_inactive(self):
+        self.ad['endDate']='2026-12-09'; self.feeds([self.ad]); self.assertRaisesRegex(ValueError,'Inactive campaign',self.run_gate)
+    def test_completed_event(self):
+        self.ad['event']={'date':'2026-12-09'}; self.feeds([self.ad]); self.assertRaisesRegex(ValueError,'Completed event',self.run_gate)
+    def test_bad_contact(self):
+        self.ad['contact']={'website':'http://example.com'}; self.feeds([self.ad]); self.assertRaisesRegex(ValueError,'HTTPS',self.run_gate)
+    def test_orphan(self):
+        self.feeds([self.ad]); (self.head/'general/advertisements.json').unlink(); self.assertRaisesRegex(ValueError,'Orphan',self.run_gate)
+    def test_category_enabled(self):
+        self.feeds([self.ad]); self.write(self.head/'general/categories/shopping.json',dict(schemaVersion=1,enabled=False,categoryId='shopping',advertisements=[self.ad])); self.assertRaisesRegex(ValueError,'Category enabled mismatch',self.run_gate)
 if __name__=='__main__': unittest.main()
