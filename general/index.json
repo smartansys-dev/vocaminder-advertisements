@@ -1,6 +1,32 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "updatedAt": "2026-12-11T02:35:15.684323+05:30",
-  "categories": []
+  "updatedAt": "2026-12-11T23:25:08.734542+05:30",
+  "categories": [
+    {
+      "id": "education",
+      "file": "categories/education.json",
+      "count": 1
+    },
+    {
+      "id": "electronics",
+      "file": "categories/electronics.json",
+      "count": 1
+    },
+    {
+      "id": "events",
+      "file": "categories/events.json",
+      "count": 1
+    },
+    {
+      "id": "restaurants",
+      "file": "categories/restaurants.json",
+      "count": 1
+    },
+    {
+      "id": "shopping",
+      "file": "categories/shopping.json",
+      "count": 1
+    }
+  ]
 }
