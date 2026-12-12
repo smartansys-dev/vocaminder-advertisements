@@ -183,7 +183,12 @@ def validate(base,head,changed,now=None):
     now=now or datetime.now(IST)
     removed=[(s,a) for s,a in old_rows if not any(b['id']==a['id'] for b in feed(head/s/'advertisements.json'))]
     require(all(expired(a,now) for s,a in removed),'Advertisement removal blocked: active record')
-    require(total>0 or bool(removed),'Empty publication')
+    # One-time, additive bootstrap only; no other changed paths or records.
+    bootstrap = (set(changed)=={'online/advertisements.json','online/index.json'}
+                 and not (base/'online').exists() and not old_rows
+                 and total==0 and read(head/'online/advertisements.json')['enabled'] is True
+                 and not any((head/'online/categories').glob('*.json')))
+    require(total>0 or bool(removed) or bootstrap,'Empty publication')
     require(not any(a['id'] in new for s,a in removed),'Scope move blocked')
     print(f'Public validation passed: {total} records')
 if __name__=='__main__':
