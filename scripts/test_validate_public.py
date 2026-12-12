@@ -76,4 +76,12 @@ class PublicValidationTest(unittest.TestCase):
         self.write(self.base/'online/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,endDate='2026-12-09')]))
         self.feeds([], 'online'); (self.head/'online/categories/shopping.json').unlink()
         self.write(self.head/'online/index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-12-10T00:00:00+05:30',categories=[])); self.online_gate()
+    def test_empty_online_bootstrap(self):
+        self.feeds([], 'online'); (self.head/'online/categories/shopping.json').unlink()
+        self.write(self.head/'online/index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-01-01T00:00:00+00:00',categories=[]))
+        paths=['online/advertisements.json','online/index.json']
+        validate(self.base,self.head,paths)
+        with self.assertRaisesRegex(ValueError,'Empty publication'): validate(self.base,self.head,paths+['general/index.json'])
+        self.write(self.base/'online/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[]))
+        with self.assertRaisesRegex(ValueError,'Empty publication'): validate(self.base,self.head,paths)
 if __name__=='__main__': unittest.main()
