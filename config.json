@@ -9,5 +9,7 @@
   "locationPriority": [
     "district",
     "general"
-  ]
+  ],
+  "onlineAdsEnabled": true,
+  "maxOnlineAds": 10
 }
