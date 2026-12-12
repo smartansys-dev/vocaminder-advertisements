@@ -9,7 +9,7 @@ def classify(paths):
     require(bool(paths), 'Empty change set')
     kinds=set()
     for p in paths:
-        if re.fullmatch(r'(general|india/tamil-nadu/[a-z0-9-]+)/(advertisements\.json|index\.json|categories/[a-z0-9_-]+\.json)',p):
+        if re.fullmatch(r'(general|online|india/tamil-nadu/[a-z0-9-]+)/(advertisements\.json|index\.json|categories/[a-z0-9_-]+\.json)',p):
             kinds.add('publication')
         elif p in MAINTENANCE or re.fullmatch(r'scripts/[a-zA-Z0-9_]+\.py|\.github/workflows/[a-zA-Z0-9_-]+\.ya?ml',p):
             kinds.add('maintenance')

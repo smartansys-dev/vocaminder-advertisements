@@ -19,3 +19,15 @@ class RoutingTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); (root/'categories.json').write_text('{"categories":[]}')
             self.assertRaisesRegex(ValueError,'Empty publication',route,root,root,['general/index.json'])
+
+    def test_online_publication(self):
+        self.assertEqual(classify(['online/advertisements.json','online/index.json','online/categories/shopping.json']), 'publication')
+    def test_online_unknown(self):
+        for path in ('online/private.json','online/categories/../private.json','online/scripts/test.py'):
+            with self.subTest(path=path): self.assertRaisesRegex(ValueError,'Unauthorized',classify,[path])
+    def test_online_mixed(self):
+        self.assertRaisesRegex(ValueError,'Mixed',classify,['online/index.json','scripts/validate_public.py'])
+    def test_online_not_bypassed(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); (root/'categories.json').write_text('{"categories":[]}')
+            self.assertRaisesRegex(ValueError,'Empty publication',route,root,root,['online/index.json'])

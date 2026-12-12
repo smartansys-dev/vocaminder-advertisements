@@ -127,7 +127,7 @@ def feed(p,category=None):
     if category: require(d['categoryId']==category,'Category mismatch')
     return d['advertisements']
 def validate(base,head,changed,now=None):
-    districts=read(Path(__file__).parent/'reference/districts.json')['districts']; scopes=['general']+['india/tamil-nadu/'+d['id'] for d in districts]
+    districts=read(Path(__file__).parent/'reference/districts.json')['districts']; scopes=['general','online']+['india/tamil-nadu/'+d['id'] for d in districts]
     cats={c['id'] for c in read(base/'categories.json')['categories'] if c['enabled'] is True}
     allowed={s+'/'+f for s in scopes for f in ['advertisements.json','index.json']+['categories/'+c+'.json' for c in cats]}
     require(bool(changed) and set(changed)<=allowed,'Unauthorized file changes: '+', '.join(sorted(set(changed)-allowed)))
