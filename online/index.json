@@ -1,6 +1,22 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "updatedAt": "2026-12-13T03:01:59.147324+05:30",
-  "categories": []
+  "updatedAt": "2026-12-13T23:05:32.864020+05:30",
+  "categories": [
+    {
+      "id": "education",
+      "file": "categories/education.json",
+      "count": 1
+    },
+    {
+      "id": "electronics",
+      "file": "categories/electronics.json",
+      "count": 1
+    },
+    {
+      "id": "shopping",
+      "file": "categories/shopping.json",
+      "count": 1
+    }
+  ]
 }
