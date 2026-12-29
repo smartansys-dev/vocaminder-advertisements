@@ -31,3 +31,19 @@ class RoutingTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); (root/'categories.json').write_text('{"categories":[]}')
             self.assertRaisesRegex(ValueError,'Empty publication',route,root,root,['online/index.json'])
+
+    def test_nationwide_publication(self):
+        self.assertEqual(classify(['india/karnataka/mysuru/advertisements.json',
+                                  'india/karnataka/mysuru/index.json',
+                                  'india/karnataka/mysuru/categories/restaurants.json']), 'publication')
+    def test_nationwide_unknown(self):
+        for p in ('india/karnataka/namakkal/advertisements.json',
+                  'india/tamil-nadu/mysuru/index.json',
+                  'india/unknown/mysuru/advertisements.json',
+                  'india/karnataka/mysuru/categories/../private.json'):
+            with self.subTest(path=p):
+                self.assertRaisesRegex(ValueError,'Unauthorized',classify,[p])
+    def test_nationwide_catalog_maintenance(self):
+        self.assertEqual(classify(['scripts/reference/districts.json','scripts/validate_public.py']), 'maintenance')
+        self.assertRaisesRegex(ValueError,'Mixed',classify,
+                               ['scripts/reference/districts.json','india/karnataka/mysuru/index.json'])

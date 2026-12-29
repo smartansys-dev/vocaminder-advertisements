@@ -1,6 +1,6 @@
 import copy, json, tempfile, unittest
 from pathlib import Path
-from validate_public import validate, ad
+from validate_public import validate, ad, district_scopes
 from datetime import datetime
 
 class PublicValidationTest(unittest.TestCase):
@@ -84,4 +84,85 @@ class PublicValidationTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Empty publication'): validate(self.base,self.head,paths+['general/index.json'])
         self.write(self.base/'online/advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[]))
         with self.assertRaisesRegex(ValueError,'Empty publication'): validate(self.base,self.head,paths)
+    def nationwide_gate(self, scope='india/karnataka/mysuru'):
+        validate(self.base,self.head,[scope+'/advertisements.json',scope+'/index.json',scope+'/categories/shopping.json'],
+                 now=datetime.fromisoformat('2026-12-10T12:00:00+05:30'))
+
+    def test_nationwide_catalog(self):
+        scopes=district_scopes()
+        self.assertEqual(len(scopes),790)
+        self.assertEqual(len({s.split('/')[1] for s in scopes}),36)
+        self.assertIn('india/karnataka/mysuru',scopes)
+        self.assertIn('india/kerala/ernakulam',scopes)
+        self.assertNotIn('india/tamil-nadu/mysuru',scopes)
+
+    def test_nationwide_valid(self):
+        self.feeds([self.ad],'india/karnataka/mysuru')
+        self.feeds([dict(self.ad,id='TN-1')],'india/tamil-nadu/namakkal')
+        self.feeds([dict(self.ad,id='KL-1')],'india/kerala/ernakulam')
+        self.nationwide_gate()
+
+    def test_nationwide_wrong_state_or_unknown_district(self):
+        for scope in ('india/tamil-nadu/mysuru','india/karnataka/namakkal','india/unknown/mysuru'):
+            with self.subTest(scope=scope):
+                self.feeds([self.ad],scope)
+                with self.assertRaisesRegex(ValueError,'Unauthorized file changes'):
+                    self.nationwide_gate(scope)
+
+    def test_nationwide_duplicate_cross_state(self):
+        self.feeds([self.ad],'india/karnataka/mysuru')
+        self.feeds([self.ad],'india/tamil-nadu/namakkal')
+        with self.assertRaisesRegex(ValueError,'Duplicate advertisement ID'):
+            self.nationwide_gate()
+
+    def test_nationwide_qa_rejected(self):
+        self.feeds([dict(self.ad,id='QA-IN-KA-MYS-900019')],'india/karnataka/mysuru')
+        with self.assertRaisesRegex(ValueError,'QA advertisement prohibited'):
+            self.nationwide_gate()
+
+    def test_nationwide_private_rejected(self):
+        self.ad['verification']['verifiedBy']='private'
+        self.feeds([self.ad],'india/karnataka/mysuru')
+        with self.assertRaisesRegex(ValueError,'verifiedBy'):
+            self.nationwide_gate()
+
+    def test_nationwide_index_mismatch(self):
+        scope='india/karnataka/mysuru'
+        self.feeds([self.ad],scope)
+        p=self.head/scope/'index.json'; doc=json.loads(p.read_text())
+        doc['categories'][0]['count']=2; self.write(p,doc)
+        with self.assertRaisesRegex(ValueError,'Index mismatch'):
+            self.nationwide_gate()
+
+    def test_nationwide_active_removal(self):
+        scope='india/karnataka/mysuru'
+        self.write(self.base/scope/'advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,id='OLD')]))
+        self.feeds([self.ad],scope)
+        with self.assertRaisesRegex(ValueError,'Advertisement removal blocked'):
+            self.nationwide_gate()
+
+    def test_nationwide_expired_removal(self):
+        scope='india/karnataka/mysuru'
+        self.write(self.base/scope/'advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,endDate='2026-12-09')]))
+        self.feeds([],scope)
+        (self.head/scope/'categories/shopping.json').unlink()
+        self.write(self.head/scope/'index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-12-10T00:00:00+05:30',categories=[]))
+        self.nationwide_gate()
+
+    def test_nationwide_scope_move_expired_rejected(self):
+        old='india/tamil-nadu/namakkal'; target='india/karnataka/mysuru'
+        self.write(self.base/old/'advertisements.json',dict(schemaVersion=1,enabled=True,advertisements=[dict(self.ad,endDate='2026-12-09')]))
+        self.feeds([],old); (self.head/old/'categories/shopping.json').unlink()
+        self.write(self.head/old/'index.json',dict(schemaVersion=1,enabled=True,updatedAt='2026-12-10T00:00:00+05:30',categories=[]))
+        self.feeds([self.ad],target)
+        with self.assertRaisesRegex(ValueError,'Scope move blocked'):
+            self.nationwide_gate()
+
+    def test_candidate_catalog_not_trusted(self):
+        scope='india/karnataka/namakkal'
+        self.feeds([self.ad],scope)
+        self.write(self.head/'scripts/reference/districts.json',{'schemaVersion':1,'countryId':'india','districtsByState':{'karnataka':['namakkal']}})
+        with self.assertRaisesRegex(ValueError,'Unauthorized file changes'):
+            self.nationwide_gate(scope)
+
 if __name__=='__main__': unittest.main()
