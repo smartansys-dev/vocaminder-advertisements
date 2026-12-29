@@ -24,6 +24,33 @@ def unique(pairs):
 def read(p):
     require(p.is_file() and not p.is_symlink(),'Missing or unsafe file: '+p.name)
     return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique,parse_constant=lambda _: (_ for _ in ()).throw(ValueError('Invalid number')))
+def district_scopes():
+    # Read only the catalog shipped with this trusted validator, never a
+    # proposed publication's reference. Retain the legacy TN list in the
+    # already allowlisted reference file so this maintenance PR can pass the
+    # previous trusted-base router.
+    doc = read(Path(__file__).parent/'reference/districts.json')
+    require(type(doc['schemaVersion']) is int and doc['schemaVersion']==1
+            and doc['countryId']=='india', 'invalid India location catalog')
+    states = doc['districtsByState']
+    require(type(states) is dict and bool(states), 'missing state catalog')
+    scopes = set()
+    def slug(value):
+        return isinstance(value, str) and len(value)<=80 and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',value)
+    for state,districts in states.items():
+        require(slug(state) and type(districts) is list and bool(districts),'invalid state catalog')
+        seen=set()
+        for district in districts:
+            require(slug(district) and district not in seen,'invalid/duplicate district ID')
+            seen.add(district)
+            scopes.add(f'india/{state}/{district}')
+    legacy={'india/tamil-nadu/'+row['id'] for row in doc['districts']}
+    require(doc['stateId']=='tamil-nadu' and legacy<=scopes,'legacy district missing from India catalog')
+    return scopes
+
+def publication_scopes():
+    return {'general','online'} | district_scopes()
+
 def keys(d,allowed):
     require(type(d) is dict,'Expected JSON object')
     require(set(d)<=set(allowed),'Unexpected public fields: '+', '.join(sorted(set(d)-set(allowed))))
@@ -127,7 +154,7 @@ def feed(p,category=None):
     if category: require(d['categoryId']==category,'Category mismatch')
     return d['advertisements']
 def validate(base,head,changed,now=None):
-    districts=read(Path(__file__).parent/'reference/districts.json')['districts']; scopes=['general','online']+['india/tamil-nadu/'+d['id'] for d in districts]
+    scopes=sorted(publication_scopes())
     cats={c['id'] for c in read(base/'categories.json')['categories'] if c['enabled'] is True}
     allowed={s+'/'+f for s in scopes for f in ['advertisements.json','index.json']+['categories/'+c+'.json' for c in cats]}
     require(bool(changed) and set(changed)<=allowed,'Unauthorized file changes: '+', '.join(sorted(set(changed)-allowed)))

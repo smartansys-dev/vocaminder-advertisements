@@ -1,0 +1,65 @@
+test_empty (test_route_public_pr.RoutingTest.test_empty) ... ok
+test_maintenance (test_route_public_pr.RoutingTest.test_maintenance) ... ok
+test_maintenance_static (test_route_public_pr.RoutingTest.test_maintenance_static) ... ok
+test_mixed (test_route_public_pr.RoutingTest.test_mixed) ... ok
+test_nationwide_catalog_maintenance (test_route_public_pr.RoutingTest.test_nationwide_catalog_maintenance) ... ok
+test_nationwide_publication (test_route_public_pr.RoutingTest.test_nationwide_publication) ... ok
+test_nationwide_unknown (test_route_public_pr.RoutingTest.test_nationwide_unknown) ... ok
+test_online_mixed (test_route_public_pr.RoutingTest.test_online_mixed) ... ok
+test_online_not_bypassed (test_route_public_pr.RoutingTest.test_online_not_bypassed) ... ok
+test_online_publication (test_route_public_pr.RoutingTest.test_online_publication) ... ok
+test_online_unknown (test_route_public_pr.RoutingTest.test_online_unknown) ... ok
+test_publication (test_route_public_pr.RoutingTest.test_publication) ... ok
+test_publication_not_bypassed (test_route_public_pr.RoutingTest.test_publication_not_bypassed) ... ok
+test_unknown (test_route_public_pr.RoutingTest.test_unknown) ... ok
+test_bad_contact (test_validate_public.PublicValidationTest.test_bad_contact) ... ok
+test_candidate_catalog_not_trusted (test_validate_public.PublicValidationTest.test_candidate_catalog_not_trusted) ... ok
+test_category (test_validate_public.PublicValidationTest.test_category) ... ok
+test_category_enabled (test_validate_public.PublicValidationTest.test_category_enabled) ... ok
+test_completed_event (test_validate_public.PublicValidationTest.test_completed_event) ... ok
+test_duplicate (test_validate_public.PublicValidationTest.test_duplicate) ... ok
+test_empty_online_bootstrap (test_validate_public.PublicValidationTest.test_empty_online_bootstrap) ... ok
+test_expired_removal (test_validate_public.PublicValidationTest.test_expired_removal) ... ok
+test_inactive (test_validate_public.PublicValidationTest.test_inactive) ... ok
+test_mismatch (test_validate_public.PublicValidationTest.test_mismatch) ... ok
+test_missing_and_qa (test_validate_public.PublicValidationTest.test_missing_and_qa) ... ok
+test_nationwide_active_removal (test_validate_public.PublicValidationTest.test_nationwide_active_removal) ... ok
+test_nationwide_catalog (test_validate_public.PublicValidationTest.test_nationwide_catalog) ... ok
+test_nationwide_duplicate_cross_state (test_validate_public.PublicValidationTest.test_nationwide_duplicate_cross_state) ... ok
+test_nationwide_expired_removal (test_validate_public.PublicValidationTest.test_nationwide_expired_removal) ... ok
+test_nationwide_index_mismatch (test_validate_public.PublicValidationTest.test_nationwide_index_mismatch) ... ok
+test_nationwide_private_rejected (test_validate_public.PublicValidationTest.test_nationwide_private_rejected) ... ok
+test_nationwide_qa_rejected (test_validate_public.PublicValidationTest.test_nationwide_qa_rejected) ... ok
+test_nationwide_scope_move_expired_rejected (test_validate_public.PublicValidationTest.test_nationwide_scope_move_expired_rejected) ... ok
+test_nationwide_valid (test_validate_public.PublicValidationTest.test_nationwide_valid) ... ok
+test_nationwide_wrong_state_or_unknown_district (test_validate_public.PublicValidationTest.test_nationwide_wrong_state_or_unknown_district) ... ok
+test_online_all_scopes (test_validate_public.PublicValidationTest.test_online_all_scopes) ... ok
+test_online_cross_scope_duplicate (test_validate_public.PublicValidationTest.test_online_cross_scope_duplicate) ... ok
+test_online_expired_removal (test_validate_public.PublicValidationTest.test_online_expired_removal) ... ok
+test_online_mismatch (test_validate_public.PublicValidationTest.test_online_mismatch) ... ok
+test_online_orphan (test_validate_public.PublicValidationTest.test_online_orphan) ... ok
+test_online_private (test_validate_public.PublicValidationTest.test_online_private) ... ok
+test_online_qa (test_validate_public.PublicValidationTest.test_online_qa) ... ok
+test_online_removal (test_validate_public.PublicValidationTest.test_online_removal) ... ok
+test_online_unverified (test_validate_public.PublicValidationTest.test_online_unverified) ... ok
+test_online_valid (test_validate_public.PublicValidationTest.test_online_valid) ... ok
+test_orphan (test_validate_public.PublicValidationTest.test_orphan) ... ok
+test_private (test_validate_public.PublicValidationTest.test_private) ... ok
+test_removal (test_validate_public.PublicValidationTest.test_removal) ... ok
+test_unauthorized (test_validate_public.PublicValidationTest.test_unauthorized) ... ok
+test_unverified (test_validate_public.PublicValidationTest.test_unverified) ... ok
+test_valid (test_validate_public.PublicValidationTest.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 2.264s
+
+OK
+Maintenance static checks passed; independent authorized review required. No candidate code executed.
+Public validation passed: 0 records
+Public validation passed: 0 records
+Public validation passed: 0 records
+Public validation passed: 3 records
+Public validation passed: 3 records
+Public validation passed: 0 records
+Public validation passed: 1 records
+Public validation passed: 1 records

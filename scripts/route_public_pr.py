@@ -1,15 +1,17 @@
 """Classify PR changes; maintenance authorization is an external review requirement."""
 import re, sys, subprocess, ast
 from pathlib import Path
-from validate_public import validate, read, require
+from validate_public import validate, read, require, publication_scopes
 
 MAINTENANCE = {'config.json', 'categories.json', 'scripts/reference/districts.json', '.github/CODEOWNERS'}
 
 def classify(paths):
     require(bool(paths), 'Empty change set')
     kinds=set()
+    scopes=publication_scopes()
     for p in paths:
-        if re.fullmatch(r'(general|online|india/tamil-nadu/[a-z0-9-]+)/(advertisements\.json|index\.json|categories/[a-z0-9_-]+\.json)',p):
+        match=re.fullmatch(r'(general|online|india/[a-z0-9-]+/[a-z0-9-]+)/(advertisements\.json|index\.json|categories/[a-z0-9_-]+\.json)',p)
+        if match and match.group(1) in scopes:
             kinds.add('publication')
         elif p in MAINTENANCE or re.fullmatch(r'scripts/[a-zA-Z0-9_]+\.py|\.github/workflows/[a-zA-Z0-9_-]+\.ya?ml',p):
             kinds.add('maintenance')
