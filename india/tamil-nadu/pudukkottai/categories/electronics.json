@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "advertisements": [
+    {
+      "id": "QA-IN-TN-PDK-900008",
+      "enabled": true,
+      "adType": "banner",
+      "priority": 92,
+      "advertiser": "Synthetic Test Business 8",
+      "advertiserId": "ADV-900008",
+      "category": "electronics",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – electronics 8",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 8",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    }
+  ],
+  "categoryId": "electronics"
+}

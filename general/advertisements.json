@@ -1,5 +1,203 @@
 {
   "schemaVersion": 1,
   "enabled": true,
-  "advertisements": []
+  "advertisements": [
+    {
+      "id": "QA-GEN-900001",
+      "enabled": true,
+      "adType": "native",
+      "priority": 99,
+      "advertiser": "Synthetic Test Business 1",
+      "advertiserId": "ADV-900001",
+      "category": "shopping",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – shopping 1",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 1",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    },
+    {
+      "id": "QA-GEN-900002",
+      "enabled": true,
+      "adType": "banner",
+      "priority": 98,
+      "advertiser": "Synthetic Test Business 2",
+      "advertiserId": "ADV-900002",
+      "category": "electronics",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – electronics 2",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 2",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    },
+    {
+      "id": "QA-GEN-900003",
+      "enabled": true,
+      "adType": "native",
+      "priority": 97,
+      "advertiser": "Synthetic Test Business 3",
+      "advertiserId": "ADV-900003",
+      "category": "restaurants",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – restaurants 3",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 3",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    },
+    {
+      "id": "QA-GEN-900004",
+      "enabled": true,
+      "adType": "banner",
+      "priority": 96,
+      "advertiser": "Synthetic Test Business 4",
+      "advertiserId": "ADV-900004",
+      "category": "events",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – events 4",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 4",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "event": {
+        "date": "2027-12-25",
+        "startTime": "11AM",
+        "endTime": "1PM",
+        "zone": "IST",
+        "freeEntry": true
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    },
+    {
+      "id": "QA-GEN-900005",
+      "enabled": true,
+      "adType": "native",
+      "priority": 95,
+      "advertiser": "Synthetic Test Business 5",
+      "advertiserId": "ADV-900005",
+      "category": "education",
+      "startDate": "2026-12-10",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — TEST ONLY – education 5",
+          "description": "Fictional development fixture; not a real offer."
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — சோதனை மட்டும் – 5",
+          "description": "இது உண்மையான விளம்பரம் அல்ல."
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "pricing": {
+        "amount": 100,
+        "currency": "INR",
+        "negotiable": false
+      },
+      "businessHours": {
+        "openTime": "9AM",
+        "closeTime": "6PM",
+        "zone": "IST"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-10T12:00:00+05:30"
+      }
+    }
+  ]
 }

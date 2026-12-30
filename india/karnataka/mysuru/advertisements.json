@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "advertisements": [
+    {
+      "id": "QA-IN-KA-MYS-900019",
+      "enabled": true,
+      "adType": "native",
+      "priority": 100,
+      "advertiser": "Synthetic Test Business 19",
+      "advertiserId": "ADV-900019",
+      "category": "restaurants",
+      "actionUrl": "https://example.com",
+      "startDate": "2026-12-29",
+      "endDate": "2027-12-31",
+      "content": {
+        "en": {
+          "title": "TEST ONLY / சோதனை மட்டும் — Mysuru Restaurant – QA Test",
+          "description": "Fictional Mysuru restaurant advertisement for Karnataka district testing. Not a real offer.",
+          "buttonText": "View Details"
+        },
+        "ta": {
+          "title": "TEST ONLY / சோதனை மட்டும் — மைசூரு உணவகம் – சோதனை",
+          "description": "கர்நாடக மாவட்ட சோதனைக்கான மாதிரி விளம்பரம். இது உண்மையான சலுகை அல்ல.",
+          "buttonText": "விவரங்களைக் காண்க"
+        }
+      },
+      "contact": {
+        "website": "https://example.com"
+      },
+      "location": {
+        "city": "Mysuru",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "country": "India"
+      },
+      "verification": {
+        "isVerified": true,
+        "verifiedDate": "2026-12-29T00:00:00+05:30"
+      }
+    }
+  ]
+}

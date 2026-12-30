@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "updatedAt": "2026-12-30T05:41:40.770515+05:30",
+  "categories": [
+    {
+      "id": "restaurants",
+      "file": "categories/restaurants.json",
+      "count": 1
+    }
+  ]
+}
